@@ -1,0 +1,57 @@
+name: Public Vendor Reference
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/vendor-reference.yml'
+      - 'vendor_reference.py'
+permissions:
+  contents: read
+jobs:
+  tailscale-reference:
+    runs-on: ubuntu-24.04
+    container: ubuntu:24.04
+    timeout-minutes: 10
+    steps:
+      - name: Prepare official vendor index
+        shell: bash
+        run: |
+          set -euo pipefail
+          apt-get -o APT::Update::Error-Mode=any update
+          apt-get install -y --no-install-recommends ca-certificates curl gnupg python3
+          mkdir -p /tmp/vendor-reference-evidence /tmp/vendor-reference-lists
+          curl --proto '=https' --tlsv1.2 -fsS --max-time 60 https://pkgs.tailscale.com/stable/ubuntu/noble.noarmor.gpg -o /tmp/vendor-reference-key.gpg
+          chmod 644 /tmp/vendor-reference-key.gpg
+          sha256sum /tmp/vendor-reference-key.gpg >/tmp/vendor-reference-evidence/key.sha256
+          gpg --batch --show-keys --with-colons --fingerprint /tmp/vendor-reference-key.gpg >/tmp/vendor-reference-evidence/key-fingerprint.txt
+          printf '%s\n' 'deb [arch=amd64 signed-by=/tmp/vendor-reference-key.gpg] https://pkgs.tailscale.com/stable/ubuntu noble main' >/tmp/vendor-reference.list
+          cat >/tmp/vendor-reference.conf <<'EOF'
+          Dir::Etc::sourcelist "/tmp/vendor-reference.list";
+          Dir::Etc::sourceparts "-";
+          Dir::State::Lists "/tmp/vendor-reference-lists";
+          APT::Update::Error-Mode "any";
+          Acquire::AllowInsecureRepositories "false";
+          Acquire::AllowDowngradeToInsecureRepositories "false";
+          APT::Get::AllowUnauthenticated "false";
+          Acquire::Check-Valid-Until "true";
+          EOF
+          APT_CONFIG=/tmp/vendor-reference.conf apt-get update 2>&1 | tee /tmp/vendor-reference-evidence/update.log
+          find /tmp/vendor-reference-lists -maxdepth 1 -type f \( -name '*InRelease' -o -name '*Release' -o -name '*Release.gpg' \) -print0 | sort -z | xargs -0 -r sha256sum >/tmp/vendor-reference-evidence/index.sha256
+          test -s /tmp/vendor-reference-evidence/index.sha256
+          cp /tmp/vendor-reference.conf /tmp/vendor-reference.list /tmp/vendor-reference-evidence/
+          date -u +%FT%TZ >/tmp/vendor-reference-evidence/index-ok.txt
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Read public package payload hashes
+        env:
+          APT_CONFIG: /tmp/vendor-reference.conf
+        run: python3 vendor_reference.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: vendor-reference
+          path: |
+            vendor-output/
+            /tmp/vendor-reference-evidence/
+          retention-days: 7
