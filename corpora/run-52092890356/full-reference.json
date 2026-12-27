@@ -1,0 +1,268 @@
+{
+  "archive_sha256": "4d323da743a807c61e9267e584a0965930181a02a2ea3e57a7cf2d549fab5f7a",
+  "artifact_id": 17969626596,
+  "head_sha": "16e7b282b3146dc3c7d30ed17cd48e5bae203111",
+  "index_receipts": {
+    "index-ok.txt": "2026-12-27T10:10:37Z\n",
+    "index.sha256": "7030f345702665ea46c438160752bf437efaf729f92b6e97ef8f80313df528c8  /tmp/vendor-reference-lists/pkgs.tailscale.com_stable_ubuntu_dists_noble_InRelease\n",
+    "key-fingerprint.txt": "pub:-:4096:1:458CA832957F5868:1582602680:::-:::scESC::::::23::0:\nfpr:::::::::2596A99EAAB33821893C0A79458CA832957F5868:\nuid:-::::1582602680::0683179D7936D7A737C4A70BF93DD11D6198AEA8::Tailscale Inc. (Package repository signing key) <info@tailscale.com>::::::::::0:\nsub:-:4096:1:B1547A3DDAAF03C6:1582602680::::::e::::::23:\nfpr:::::::::2F625B3A774B946822EDDBEEB1547A3DDAAF03C6:\n",
+    "key.sha256": "3e03dacf222698c60b8e2f990b809ca1b3e104de127767864284e6c228f1fb39  /tmp/vendor-reference-key.gpg\n",
+    "update.log": "Get:1 https://pkgs.tailscale.com/stable/ubuntu noble InRelease\nGet:2 https://pkgs.tailscale.com/stable/ubuntu noble/main all Packages [351 B]\nGet:3 https://pkgs.tailscale.com/stable/ubuntu noble/main amd64 Packages [17.5 kB]\nFetched 24.5 kB in 0s (107 kB/s)\nReading package lists...\n",
+    "vendor-reference.conf": "Dir::Etc::sourcelist \"/tmp/vendor-reference.list\";\nDir::Etc::sourceparts \"-\";\nDir::State::Lists \"/tmp/vendor-reference-lists\";\nAPT::Update::Error-Mode \"any\";\nAcquire::AllowInsecureRepositories \"false\";\nAcquire::AllowDowngradeToInsecureRepositories \"false\";\nAPT::Get::AllowUnauthenticated \"false\";\nAcquire::Check-Valid-Until \"true\";\n",
+    "vendor-reference.list": "deb [arch=amd64 signed-by=/tmp/vendor-reference-key.gpg] https://pkgs.tailscale.com/stable/ubuntu noble main\n"
+  },
+  "run_id": 52092890356,
+  "summary": {
+    "reference_regular_paths_all_payload": 36,
+    "status": "COMPLETE",
+    "trust": "Vendor key retrieved by HTTPS from official vendor URL; APT signed index validated against that key, fingerprint recorded; independent out-of-band root verification not performed. No subject inputs or target execution.",
+    "versions": [
+      {
+        "archive_sha256": "b6be8819e3c19ce4eaa9abb0e65a7bf4bd795087232f03499fb1320b09492603",
+        "payload": {
+          "archive_sha256": "b6be8819e3c19ce4eaa9abb0e65a7bf4bd795087232f03499fb1320b09492603",
+          "files": {
+            "etc/default/tailscaled": {
+              "kind": "regular",
+              "sha256": "dccbbcb1f19cf455e41c9f2551733ab92433d162bd7d17564390db21f76bff93",
+              "size": 287
+            },
+            "lib/systemd/system/tailscale-online.target": {
+              "kind": "regular",
+              "sha256": "9a3de2878785c9157296840527ff1f2212fa4f800c343fe720975d994a5f8861",
+              "size": 114
+            },
+            "lib/systemd/system/tailscale-wait-online.service": {
+              "kind": "regular",
+              "sha256": "29e8181238b676071a1de377560a29a879adb2566a57873bba5c93c27ba7cfed",
+              "size": 226
+            },
+            "lib/systemd/system/tailscaled.service": {
+              "kind": "regular",
+              "sha256": "b975caad21103ab3086998b56e0003181e7473819921226bb22d243a4df7e7f6",
+              "size": 634
+            },
+            "usr/bin/tailscale": {
+              "kind": "regular",
+              "sha256": "874b57e573419c8500963bdb58e8e32b4da6bceb5495b1bd1e2bc05ee33d5db5",
+              "size": 34505845
+            },
+            "usr/sbin/tailscaled": {
+              "kind": "regular",
+              "sha256": "a1c0b6a83d5647bffb94b02f9a2532f19f82f7df47e728ba5242fb134efd21a5",
+              "size": 44576415
+            }
+          },
+          "trust": "CHECKSUM_MATCH_ONLY; signed metadata verification external prerequisite"
+        },
+        "status": "INDEX_AND_ARCHIVE_SHA256_MATCH",
+        "version": "1.106.6"
+      },
+      {
+        "archive_sha256": "d93ea348850b6a2e9cfe877526911dee40577cd28159294f127328edc7f1b6c1",
+        "payload": {
+          "archive_sha256": "d93ea348850b6a2e9cfe877526911dee40577cd28159294f127328edc7f1b6c1",
+          "files": {
+            "etc/default/tailscaled": {
+              "kind": "regular",
+              "sha256": "dccbbcb1f19cf455e41c9f2551733ab92433d162bd7d17564390db21f76bff93",
+              "size": 287
+            },
+            "lib/systemd/system/tailscale-online.target": {
+              "kind": "regular",
+              "sha256": "9a3de2878785c9157296840527ff1f2212fa4f800c343fe720975d994a5f8861",
+              "size": 114
+            },
+            "lib/systemd/system/tailscale-wait-online.service": {
+              "kind": "regular",
+              "sha256": "29e8181238b676071a1de377560a29a879adb2566a57873bba5c93c27ba7cfed",
+              "size": 226
+            },
+            "lib/systemd/system/tailscaled.service": {
+              "kind": "regular",
+              "sha256": "b975caad21103ab3086998b56e0003181e7473819921226bb22d243a4df7e7f6",
+              "size": 634
+            },
+            "usr/bin/tailscale": {
+              "kind": "regular",
+              "sha256": "0d56f6e3fea784d8a85643ad638224f397206e6aa1993e4ad17440714709446d",
+              "size": 34507181
+            },
+            "usr/sbin/tailscaled": {
+              "kind": "regular",
+              "sha256": "5cd80d166bce922da0acc8fcb9b5cd4729266cffe5da29fa21ea3bdfc313ee75",
+              "size": 44574576
+            }
+          },
+          "trust": "CHECKSUM_MATCH_ONLY; signed metadata verification external prerequisite"
+        },
+        "status": "INDEX_AND_ARCHIVE_SHA256_MATCH",
+        "version": "1.106.5"
+      },
+      {
+        "archive_sha256": "12f8cf7b1da6537686f8c0019878d1b912c064e3974d22c6826dde3534bfa8d3",
+        "payload": {
+          "archive_sha256": "12f8cf7b1da6537686f8c0019878d1b912c064e3974d22c6826dde3534bfa8d3",
+          "files": {
+            "etc/default/tailscaled": {
+              "kind": "regular",
+              "sha256": "dccbbcb1f19cf455e41c9f2551733ab92433d162bd7d17564390db21f76bff93",
+              "size": 287
+            },
+            "lib/systemd/system/tailscale-online.target": {
+              "kind": "regular",
+              "sha256": "9a3de2878785c9157296840527ff1f2212fa4f800c343fe720975d994a5f8861",
+              "size": 114
+            },
+            "lib/systemd/system/tailscale-wait-online.service": {
+              "kind": "regular",
+              "sha256": "29e8181238b676071a1de377560a29a879adb2566a57873bba5c93c27ba7cfed",
+              "size": 226
+            },
+            "lib/systemd/system/tailscaled.service": {
+              "kind": "regular",
+              "sha256": "b975caad21103ab3086998b56e0003181e7473819921226bb22d243a4df7e7f6",
+              "size": 634
+            },
+            "usr/bin/tailscale": {
+              "kind": "regular",
+              "sha256": "b96607410afcb8e8d24d03ae98ab34202879955e5b6742f08db590d73d0a6f88",
+              "size": 34493716
+            },
+            "usr/sbin/tailscaled": {
+              "kind": "regular",
+              "sha256": "cd3b87de81ef21bc312c0ea16339264593e1f6671df45ddd0e31b82d6c54d6b0",
+              "size": 44557429
+            }
+          },
+          "trust": "CHECKSUM_MATCH_ONLY; signed metadata verification external prerequisite"
+        },
+        "status": "INDEX_AND_ARCHIVE_SHA256_MATCH",
+        "version": "1.106.4"
+      },
+      {
+        "archive_sha256": "b5b6192a17257d9267d4b9fd91d983d5b78645db0a21fc9da1973d5e60d77b25",
+        "payload": {
+          "archive_sha256": "b5b6192a17257d9267d4b9fd91d983d5b78645db0a21fc9da1973d5e60d77b25",
+          "files": {
+            "etc/default/tailscaled": {
+              "kind": "regular",
+              "sha256": "dccbbcb1f19cf455e41c9f2551733ab92433d162bd7d17564390db21f76bff93",
+              "size": 287
+            },
+            "lib/systemd/system/tailscale-online.target": {
+              "kind": "regular",
+              "sha256": "9a3de2878785c9157296840527ff1f2212fa4f800c343fe720975d994a5f8861",
+              "size": 114
+            },
+            "lib/systemd/system/tailscale-wait-online.service": {
+              "kind": "regular",
+              "sha256": "29e8181238b676071a1de377560a29a879adb2566a57873bba5c93c27ba7cfed",
+              "size": 226
+            },
+            "lib/systemd/system/tailscaled.service": {
+              "kind": "regular",
+              "sha256": "b975caad21103ab3086998b56e0003181e7473819921226bb22d243a4df7e7f6",
+              "size": 634
+            },
+            "usr/bin/tailscale": {
+              "kind": "regular",
+              "sha256": "5ee70c8eb66d7f054051ce87fca173d09199407a513ccd43f68630be4611bfb3",
+              "size": 34493835
+            },
+            "usr/sbin/tailscaled": {
+              "kind": "regular",
+              "sha256": "17d299d0d7a9e188516729bc56fb1d95378b90bb0c8798e77fce41685864ab37",
+              "size": 44547331
+            }
+          },
+          "trust": "CHECKSUM_MATCH_ONLY; signed metadata verification external prerequisite"
+        },
+        "status": "INDEX_AND_ARCHIVE_SHA256_MATCH",
+        "version": "1.106.3"
+      },
+      {
+        "archive_sha256": "a41efd469875e27b4d8f313e07476f9bae459bafab305a3f2621ff5b5254a885",
+        "payload": {
+          "archive_sha256": "a41efd469875e27b4d8f313e07476f9bae459bafab305a3f2621ff5b5254a885",
+          "files": {
+            "etc/default/tailscaled": {
+              "kind": "regular",
+              "sha256": "dccbbcb1f19cf455e41c9f2551733ab92433d162bd7d17564390db21f76bff93",
+              "size": 287
+            },
+            "lib/systemd/system/tailscale-online.target": {
+              "kind": "regular",
+              "sha256": "9a3de2878785c9157296840527ff1f2212fa4f800c343fe720975d994a5f8861",
+              "size": 114
+            },
+            "lib/systemd/system/tailscale-wait-online.service": {
+              "kind": "regular",
+              "sha256": "29e8181238b676071a1de377560a29a879adb2566a57873bba5c93c27ba7cfed",
+              "size": 226
+            },
+            "lib/systemd/system/tailscaled.service": {
+              "kind": "regular",
+              "sha256": "b975caad21103ab3086998b56e0003181e7473819921226bb22d243a4df7e7f6",
+              "size": 634
+            },
+            "usr/bin/tailscale": {
+              "kind": "regular",
+              "sha256": "6ff883f468ded6221ba16a34c09cbf8ba4488bf889bf6575e040684677e1a02c",
+              "size": 34348797
+            },
+            "usr/sbin/tailscaled": {
+              "kind": "regular",
+              "sha256": "38f0ffb0f156ca3ebad33c420bea626933e877be54c38c66cfa155dfa84540af",
+              "size": 43937816
+            }
+          },
+          "trust": "CHECKSUM_MATCH_ONLY; signed metadata verification external prerequisite"
+        },
+        "status": "INDEX_AND_ARCHIVE_SHA256_MATCH",
+        "version": "1.104.7"
+      },
+      {
+        "archive_sha256": "193acb9d298f2a00f157217cf574820a7ebea691d41afbb8ca40c1d54e888d3e",
+        "payload": {
+          "archive_sha256": "193acb9d298f2a00f157217cf574820a7ebea691d41afbb8ca40c1d54e888d3e",
+          "files": {
+            "etc/default/tailscaled": {
+              "kind": "regular",
+              "sha256": "dccbbcb1f19cf455e41c9f2551733ab92433d162bd7d17564390db21f76bff93",
+              "size": 287
+            },
+            "lib/systemd/system/tailscale-online.target": {
+              "kind": "regular",
+              "sha256": "9a3de2878785c9157296840527ff1f2212fa4f800c343fe720975d994a5f8861",
+              "size": 114
+            },
+            "lib/systemd/system/tailscale-wait-online.service": {
+              "kind": "regular",
+              "sha256": "29e8181238b676071a1de377560a29a879adb2566a57873bba5c93c27ba7cfed",
+              "size": 226
+            },
+            "lib/systemd/system/tailscaled.service": {
+              "kind": "regular",
+              "sha256": "b975caad21103ab3086998b56e0003181e7473819921226bb22d243a4df7e7f6",
+              "size": 634
+            },
+            "usr/bin/tailscale": {
+              "kind": "regular",
+              "sha256": "a781895a86932424dce380c8b445c77b8568dd2248a7fed20ba77ce3cb221185",
+              "size": 34346837
+            },
+            "usr/sbin/tailscaled": {
+              "kind": "regular",
+              "sha256": "01106e93593dfe01ba6d8615ba5de40222ce3e54797525cc66ef7795f682c216",
+              "size": 43936416
+            }
+          },
+          "trust": "CHECKSUM_MATCH_ONLY; signed metadata verification external prerequisite"
+        },
+        "status": "INDEX_AND_ARCHIVE_SHA256_MATCH",
+        "version": "1.104.6"
+      }
+    ]
+  }
+}
