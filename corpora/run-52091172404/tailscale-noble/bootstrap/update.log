@@ -1,0 +1,5 @@
+Get:1 https://pkgs.tailscale.com/stable/ubuntu noble InRelease
+Get:2 https://pkgs.tailscale.com/stable/ubuntu noble/main all Packages [351 B]
+Get:3 https://pkgs.tailscale.com/stable/ubuntu noble/main amd64 Packages [17.5 kB]
+Fetched 24.5 kB in 0s (198 kB/s)
+Reading package lists...

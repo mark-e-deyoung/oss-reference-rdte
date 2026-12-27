@@ -1,0 +1,70 @@
+{
+  "reference_regular_paths": 6,
+  "status": "COMPLETE",
+  "trust": "Vendor key retrieved by HTTPS from official vendor URL; APT signed index validated against that key, fingerprint recorded; independent out-of-band root verification not performed. No subject inputs or target execution.",
+  "versions": [
+    {
+      "archive_sha256": "b6be8819e3c19ce4eaa9abb0e65a7bf4bd795087232f03499fb1320b09492603",
+      "payload": {
+        "archive_sha256": "b6be8819e3c19ce4eaa9abb0e65a7bf4bd795087232f03499fb1320b09492603",
+        "files": {
+          "usr/bin/tailscale": {
+            "kind": "regular",
+            "sha256": "874b57e573419c8500963bdb58e8e32b4da6bceb5495b1bd1e2bc05ee33d5db5",
+            "size": 34505845
+          },
+          "usr/sbin/tailscaled": {
+            "kind": "regular",
+            "sha256": "a1c0b6a83d5647bffb94b02f9a2532f19f82f7df47e728ba5242fb134efd21a5",
+            "size": 44576415
+          }
+        },
+        "trust": "CHECKSUM_MATCH_ONLY; signed metadata verification external prerequisite"
+      },
+      "status": "INDEX_AND_ARCHIVE_SHA256_MATCH",
+      "version": "1.106.6"
+    },
+    {
+      "archive_sha256": "d93ea348850b6a2e9cfe877526911dee40577cd28159294f127328edc7f1b6c1",
+      "payload": {
+        "archive_sha256": "d93ea348850b6a2e9cfe877526911dee40577cd28159294f127328edc7f1b6c1",
+        "files": {
+          "usr/bin/tailscale": {
+            "kind": "regular",
+            "sha256": "0d56f6e3fea784d8a85643ad638224f397206e6aa1993e4ad17440714709446d",
+            "size": 34507181
+          },
+          "usr/sbin/tailscaled": {
+            "kind": "regular",
+            "sha256": "5cd80d166bce922da0acc8fcb9b5cd4729266cffe5da29fa21ea3bdfc313ee75",
+            "size": 44574576
+          }
+        },
+        "trust": "CHECKSUM_MATCH_ONLY; signed metadata verification external prerequisite"
+      },
+      "status": "INDEX_AND_ARCHIVE_SHA256_MATCH",
+      "version": "1.106.5"
+    },
+    {
+      "archive_sha256": "12f8cf7b1da6537686f8c0019878d1b912c064e3974d22c6826dde3534bfa8d3",
+      "payload": {
+        "archive_sha256": "12f8cf7b1da6537686f8c0019878d1b912c064e3974d22c6826dde3534bfa8d3",
+        "files": {
+          "usr/bin/tailscale": {
+            "kind": "regular",
+            "sha256": "b96607410afcb8e8d24d03ae98ab34202879955e5b6742f08db590d73d0a6f88",
+            "size": 34493716
+          },
+          "usr/sbin/tailscaled": {
+            "kind": "regular",
+            "sha256": "cd3b87de81ef21bc312c0ea16339264593e1f6671df45ddd0e31b82d6c54d6b0",
+            "size": 44557429
+          }
+        },
+        "trust": "CHECKSUM_MATCH_ONLY; signed metadata verification external prerequisite"
+      },
+      "status": "INDEX_AND_ARCHIVE_SHA256_MATCH",
+      "version": "1.106.4"
+    }
+  ]
+}

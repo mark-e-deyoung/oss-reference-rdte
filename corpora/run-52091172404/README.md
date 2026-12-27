@@ -1,0 +1,2 @@
+# Public vendor reference
+Run 52091172404 succeeded, source dfa6aeeae2b4feeac79cc88fce499530ce827e31, artifact 17969061271 SHA256 732b5356efd81c5d5c5bd44dfa18879b3ca3b928cdc233d2f837e845c2dda3d9 verified. Three stable Ubuntu Noble amd64 Tailscale package versions: 1.106.6, 1.106.5, 1.106.4; 6 regular payload paths. Official HTTPS key bootstrap; signed APT index and archive SHA256 validated against retrieved key. Independent out-of-band key trust not qualified. No vendor software installed or executed, no private input. Only public reference metadata retained.

@@ -1,0 +1,1 @@
+deb [arch=amd64 signed-by=/tmp/vendor-reference-key.gpg] https://pkgs.tailscale.com/stable/ubuntu noble main

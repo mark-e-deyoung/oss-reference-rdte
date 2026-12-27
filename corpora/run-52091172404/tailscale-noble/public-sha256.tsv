@@ -1,0 +1,6 @@
+874b57e573419c8500963bdb58e8e32b4da6bceb5495b1bd1e2bc05ee33d5db5	tailscale:1.106.6:usr/bin/tailscale
+a1c0b6a83d5647bffb94b02f9a2532f19f82f7df47e728ba5242fb134efd21a5	tailscale:1.106.6:usr/sbin/tailscaled
+0d56f6e3fea784d8a85643ad638224f397206e6aa1993e4ad17440714709446d	tailscale:1.106.5:usr/bin/tailscale
+5cd80d166bce922da0acc8fcb9b5cd4729266cffe5da29fa21ea3bdfc313ee75	tailscale:1.106.5:usr/sbin/tailscaled
+b96607410afcb8e8d24d03ae98ab34202879955e5b6742f08db590d73d0a6f88	tailscale:1.106.4:usr/bin/tailscale
+cd3b87de81ef21bc312c0ea16339264593e1f6671df45ddd0e31b82d6c54d6b0	tailscale:1.106.4:usr/sbin/tailscaled
