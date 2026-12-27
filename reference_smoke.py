@@ -2,7 +2,7 @@
 """Public-only reference corpus from apt-authenticated official package candidates."""
 import collections,hashlib,json,os,pathlib,pwd,re,shutil,subprocess,tempfile
 from deb_payload import read_deb
-PACKAGES=('git','coreutils','file','tar','binutils','binutils-x86-64-linux-gnu','gcc','zstd','bash','findutils','grep','sed','diffutils')
+PACKAGES=('git','coreutils','file','tar','binutils','binutils-x86-64-linux-gnu','gcc','zstd','bash','findutils','grep','sed','diffutils','util-linux','bsdutils','procps','iproute2','openssl','curl','wget','gzip','xz-utils','bzip2','unzip','zip','patch','make','gawk','mawk','dash','less','libc-bin','debianutils','ncurses-bin','passwd','login','hostname','iputils-ping','e2fsprogs')
 ROOTS=('usr/bin/','bin/','usr/sbin/','sbin/')
 APT=['apt-get','-o','Acquire::AllowInsecureRepositories=false','-o','Acquire::AllowDowngradeToInsecureRepositories=false','-o','APT::Get::AllowUnauthenticated=false']
 def cmd(args,cwd=None):
@@ -52,9 +52,13 @@ def main():
         raise SystemExit('Missing isolated official APT bootstrap receipt')
     if cmd(['dpkg','--print-architecture']).strip()!='amd64':raise SystemExit('Expected amd64 distribution')
     shutil.copytree(receipt,out/'bootstrap-evidence')
+    os_release=(out/'os-release.txt').read_text()
+    compiler='gcc-13-x86-64-linux-gnu' if re.search(r'^ID=ubuntu$',os_release,re.M) else 'gcc-14-x86-64-linux-gnu' if re.search(r'^ID=debian$',os_release,re.M) else None
+    if compiler is None:raise SystemExit('Unsupported distro for compiler reference')
+    packages=PACKAGES+(compiler,)
     rows=[];count=0
     with (out/'public-sha256.tsv').open('w') as t:
-        for name in PACKAGES:
+        for name in packages:
             try:r=collect(name,out)
             except Exception as e:
                 r={'name':name,'status':'ERROR','type':type(e).__name__,'message':str(e)[:500]}
@@ -65,7 +69,7 @@ def main():
                     t.write(f"{f['sha256']}\t{name}:{r['version']}:{path}\n");count+=1
     statuses=collections.Counter(r['status'] for r in rows)
     success=statuses['APT_INDEX_AND_PAYLOAD_SHA256_MATCH']
-    status='COMPLETE' if count and success==len(PACKAGES) else 'PARTIAL' if count else 'NO_REFERENCES'
+    status='COMPLETE' if count and success==len(packages) else 'PARTIAL' if count else 'NO_REFERENCES'
     summary={'status':status,'packages':rows,'reference_regular_paths':count,'counts_by_status':dict(statuses),'scope':'generic public packages only; archive expected digest obtained from isolated official APT index after authenticated apt update; no private target input; source lineage not inferred'}
     (out/'summary.json').write_text(json.dumps(summary,indent=2,sort_keys=True)+'\n')
     print(json.dumps({'status':status,'packages':[(r['name'],r['status']) for r in rows],'reference_regular_paths':count},indent=2))
