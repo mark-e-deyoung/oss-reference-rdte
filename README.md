@@ -1,2 +1,8 @@
-# oss-reference-rdte
-Public research fixtures and reproducible reference hashes for upstream open-source packages.
+# Public upstream package reference RDT&E — W6 reviewed candidate
+Generic, public-only reference corpus for x86-64 Ubuntu 24.04 and Debian 13. No private target input, hashes, proprietary data, credentials, or target execution permitted.
+
+The standard public GitHub-hosted workflow selects official base-image tags (mutable; runtime metadata and native image-pull logs determine actual identity), explicitly isolates official distribution APT sources using base-image archive keyrings, and refuses insecure/unauthenticated repositories/packages. It records source configuration, keyring hash, signed InRelease hashes, and authenticated update log; verifies exact metadata/package identity/SHA256 then streams public package payload hashes from ordinary executable directories without installing target packages. The trust root is the official container image's distribution keyring; this is not independently pinned certificate verification or reproducible-build proof. HTTP repository transport is authenticated by signed APT metadata and package digests, not confidentiality.
+
+The reference corpus includes `/usr/bin`, `/usr/sbin`, `/bin`, `/sbin` paths (for legacy vs merged-usr packages), content hashes, symlink records, and internal hardlink resolution. Exact reference bytes identify equality, not source ownership or modification. Distinct content, no match, or missing path does not prove a source patch.
+
+`python3 -m unittest -v test_reference_smoke` — six local tests passed, including original benign .deb round-trip against mocked apt input. The workflow parsed locally; native public GHA run remains unqualified until observed. A missing candidate/exception produces explicit PARTIAL or NO_REFERENCES and nonzero exit; artifact upload always executes to preserve public output/log receipts. Commit the workflow after its scripts if using multiple sequential commits, to avoid a premature push run.

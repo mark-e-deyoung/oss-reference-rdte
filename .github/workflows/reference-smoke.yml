@@ -1,0 +1,72 @@
+name: Public OSS Reference Smoke
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/reference-smoke.yml'
+      - 'reference_smoke.py'
+      - 'deb_payload.py'
+permissions:
+  contents: read
+jobs:
+  corpus:
+    strategy:
+      fail-fast: false
+      matrix:
+        distro: ['ubuntu:24.04', 'debian:13']
+    runs-on: ubuntu-24.04
+    container: ${{ matrix.distro }}
+    timeout-minutes: 12
+    env:
+      APT_CONFIG: /tmp/public-reference-apt.conf
+    steps:
+      - name: Authenticate official distribution index
+        shell: bash
+        run: |
+          set -euo pipefail
+          . /etc/os-release
+          mkdir -p /tmp/public-reference-bootstrap /tmp/public-reference-lists
+          case "$ID:$VERSION_CODENAME" in
+            ubuntu:noble)
+              keyring=/usr/share/keyrings/ubuntu-archive-keyring.gpg
+              printf '%s\n' "deb [arch=amd64 signed-by=$keyring] http://archive.ubuntu.com/ubuntu noble main universe" "deb [arch=amd64 signed-by=$keyring] http://archive.ubuntu.com/ubuntu noble-updates main universe" "deb [arch=amd64 signed-by=$keyring] http://security.ubuntu.com/ubuntu noble-security main universe" >/tmp/public-reference.sources.list
+              ;;
+            debian:trixie)
+              keyring=/usr/share/keyrings/debian-archive-keyring.gpg
+              printf '%s\n' "deb [arch=amd64 signed-by=$keyring] http://deb.debian.org/debian trixie main" "deb [arch=amd64 signed-by=$keyring] http://deb.debian.org/debian trixie-updates main" "deb [arch=amd64 signed-by=$keyring] http://deb.debian.org/debian-security trixie-security main" >/tmp/public-reference.sources.list
+              ;;
+            *) echo 'Unexpected distribution' >&2; exit 1 ;;
+          esac
+          test "$(dpkg --print-architecture)" = amd64
+          test -s "$keyring"
+          cat >"$APT_CONFIG" <<'APT_CONF'
+          Dir::Etc::sourcelist "/tmp/public-reference.sources.list";
+          Dir::Etc::sourceparts "-";
+          Dir::State::Lists "/tmp/public-reference-lists";
+          APT::Update::Error-Mode "any";
+          Acquire::AllowInsecureRepositories "false";
+          Acquire::AllowDowngradeToInsecureRepositories "false";
+          Acquire::Check-Valid-Until "true";
+          APT::Get::AllowUnauthenticated "false";
+          APT_CONF
+          cp "$APT_CONFIG" /tmp/public-reference.sources.list /tmp/public-reference-bootstrap/
+          sha256sum "$keyring" >/tmp/public-reference-bootstrap/archive-keyring.sha256
+          apt-get update 2>&1 | tee /tmp/public-reference-bootstrap/apt-update.log
+          find /tmp/public-reference-lists -maxdepth 1 -type f -name '*InRelease' -print0 | sort -z | xargs -0 -r sha256sum >/tmp/public-reference-bootstrap/inrelease.sha256
+          test -s /tmp/public-reference-bootstrap/inrelease.sha256
+          date -u +%FT%TZ >/tmp/public-reference-bootstrap/apt-update-success.txt
+          apt-get install -y --no-install-recommends python3 ca-certificates
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Generate public-only reference hashes
+        run: python3 reference_smoke.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: reference-corpus-${{ strategy.job-index }}
+          path: |
+            reference-output/
+            /tmp/public-reference-bootstrap/
+          retention-days: 7
+          if-no-files-found: warn
