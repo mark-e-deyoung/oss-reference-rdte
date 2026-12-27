@@ -1,0 +1,410 @@
+{
+  "counts_by_status": {
+    "APT_INDEX_AND_PAYLOAD_SHA256_MATCH": 40
+  },
+  "packages": [
+    {
+      "apt_policy": "git:\n  Installed: (none)\n  Candidate: 1:2.43.0-1ubuntu7.5\n  Version table:\n     1:2.43.0-1ubuntu7.5 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n     1:2.43.0-1ubuntu7 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "ed3a35ddf6bc131de8153dcbb66ffacb62285504d4fbb9ee8f6ef0507b71b77e",
+      "filename": "pool/main/g/git/git_2.43.0-1ubuntu7.5_amd64.deb",
+      "name": "git",
+      "source_package_field": "git",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1:2.43.0-1ubuntu7.5"
+    },
+    {
+      "apt_policy": "coreutils:\n  Installed: 9.4-3ubuntu6.3\n  Candidate: 9.4-3ubuntu6.3\n  Version table:\n *** 9.4-3ubuntu6.3 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n        100 /var/lib/dpkg/status\n     9.4-3ubuntu6 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "e1e9a17892be0cc83b7cea747edf331ffeb6d6c010b4db296e60d888e8e9274c",
+      "filename": "pool/main/c/coreutils/coreutils_9.4-3ubuntu6.3_amd64.deb",
+      "name": "coreutils",
+      "source_package_field": "coreutils",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "9.4-3ubuntu6.3"
+    },
+    {
+      "apt_policy": "file:\n  Installed: (none)\n  Candidate: 1:5.45-3build1\n  Version table:\n     1:5.45-3build1 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "17dae1d6e803d0304e318f451c8abf62cbd5bb2a0068300cdeea77c62075b895",
+      "filename": "pool/main/f/file/file_5.45-3build1_amd64.deb",
+      "name": "file",
+      "source_package_field": "file",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1:5.45-3build1"
+    },
+    {
+      "apt_policy": "tar:\n  Installed: 1.35+dfsg-3ubuntu0.5\n  Candidate: 1.35+dfsg-3ubuntu0.5\n  Version table:\n *** 1.35+dfsg-3ubuntu0.5 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n        100 /var/lib/dpkg/status\n     1.35+dfsg-3build1 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "179af9f65a1823b510bd298b4007b7948b339c939e5e2bd48c1d441051c4d8ef",
+      "filename": "pool/main/t/tar/tar_1.35+dfsg-3ubuntu0.5_amd64.deb",
+      "name": "tar",
+      "source_package_field": "tar",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1.35+dfsg-3ubuntu0.5"
+    },
+    {
+      "apt_policy": "binutils:\n  Installed: (none)\n  Candidate: 2.42-4ubuntu2.12\n  Version table:\n     2.42-4ubuntu2.12 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n     2.42-4ubuntu2 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "ddae2b7db560b9e182021e83216aab2dbc979d9a289414b9e7dc94d2bbe531d5",
+      "filename": "pool/main/b/binutils/binutils_2.42-4ubuntu2.12_amd64.deb",
+      "name": "binutils",
+      "source_package_field": "binutils",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "2.42-4ubuntu2.12"
+    },
+    {
+      "apt_policy": "binutils-x86-64-linux-gnu:\n  Installed: (none)\n  Candidate: 2.42-4ubuntu2.12\n  Version table:\n     2.42-4ubuntu2.12 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n     2.42-4ubuntu2 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "bd898cf6c8a202568504ad00b8553c3ccc28fef3a3a3f6bad49c2c616566c79c",
+      "filename": "pool/main/b/binutils/binutils-x86-64-linux-gnu_2.42-4ubuntu2.12_amd64.deb",
+      "name": "binutils-x86-64-linux-gnu",
+      "source_package_field": "binutils",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "2.42-4ubuntu2.12"
+    },
+    {
+      "apt_policy": "gcc:\n  Installed: (none)\n  Candidate: 4:13.2.0-7ubuntu1\n  Version table:\n     4:13.2.0-7ubuntu1 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "0e0bb8b25153ed1c44ab92bc219eed469fcb5820c5c0bc6454b2fd366a33d3ee",
+      "filename": "pool/main/g/gcc-defaults/gcc_13.2.0-7ubuntu1_amd64.deb",
+      "name": "gcc",
+      "source_package_field": "gcc-defaults (1.214ubuntu1)",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "4:13.2.0-7ubuntu1"
+    },
+    {
+      "apt_policy": "zstd:\n  Installed: (none)\n  Candidate: 1.5.5+dfsg2-2ubuntu0.1\n  Version table:\n     1.5.5+dfsg2-2ubuntu0.1 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n     1.5.5+dfsg2-2build1 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "b4b2eb8543555897d07fa90c7804fc697d905d6535ffdedfb622266186ab9b84",
+      "filename": "pool/main/libz/libzstd/zstd_1.5.5+dfsg2-2ubuntu0.1_amd64.deb",
+      "name": "zstd",
+      "source_package_field": "libzstd",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1.5.5+dfsg2-2ubuntu0.1"
+    },
+    {
+      "apt_policy": "bash:\n  Installed: 5.2.21-2ubuntu4\n  Candidate: 5.2.21-2ubuntu4\n  Version table:\n *** 5.2.21-2ubuntu4 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n        100 /var/lib/dpkg/status\n",
+      "architecture": "amd64",
+      "archive_sha256": "73de311a21e094e29ac01527d2b52226cc87fde0a5b57032902251b426d92c66",
+      "filename": "pool/main/b/bash/bash_5.2.21-2ubuntu4_amd64.deb",
+      "name": "bash",
+      "source_package_field": "bash",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "5.2.21-2ubuntu4"
+    },
+    {
+      "apt_policy": "findutils:\n  Installed: 4.9.0-5build1\n  Candidate: 4.9.0-5build1\n  Version table:\n *** 4.9.0-5build1 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n        100 /var/lib/dpkg/status\n",
+      "architecture": "amd64",
+      "archive_sha256": "96490acdee09245bb47ff4684dc59a7ac3b29619da868ef3e9d8323c61a02ac4",
+      "filename": "pool/main/f/findutils/findutils_4.9.0-5build1_amd64.deb",
+      "name": "findutils",
+      "source_package_field": "findutils",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "4.9.0-5build1"
+    },
+    {
+      "apt_policy": "grep:\n  Installed: 3.11-4build1\n  Candidate: 3.11-4build1\n  Version table:\n *** 3.11-4build1 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n        100 /var/lib/dpkg/status\n",
+      "architecture": "amd64",
+      "archive_sha256": "fc0fdc5983ea3d3579ccf335e51dec69684a0dd9bb915734999c5733add9507a",
+      "filename": "pool/main/g/grep/grep_3.11-4build1_amd64.deb",
+      "name": "grep",
+      "source_package_field": "grep",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "3.11-4build1"
+    },
+    {
+      "apt_policy": "sed:\n  Installed: 4.9-2ubuntu0.24.04.1\n  Candidate: 4.9-2ubuntu0.24.04.1\n  Version table:\n *** 4.9-2ubuntu0.24.04.1 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n        100 /var/lib/dpkg/status\n     4.9-2build1 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "5406c0950df2653be3d4acaf9f169c51d30cf4a617b63423e64d2853b0d72b5c",
+      "filename": "pool/main/s/sed/sed_4.9-2ubuntu0.24.04.1_amd64.deb",
+      "name": "sed",
+      "source_package_field": "sed",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "4.9-2ubuntu0.24.04.1"
+    },
+    {
+      "apt_policy": "diffutils:\n  Installed: 1:3.10-1ubuntu0.1\n  Candidate: 1:3.10-1ubuntu0.1\n  Version table:\n *** 1:3.10-1ubuntu0.1 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n        100 /var/lib/dpkg/status\n     1:3.10-1build1 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "c2acc7889f1d75986c40bee57c0875c02146a9c8833980abfb0a6c62c52301d3",
+      "filename": "pool/main/d/diffutils/diffutils_3.10-1ubuntu0.1_amd64.deb",
+      "name": "diffutils",
+      "source_package_field": "diffutils",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1:3.10-1ubuntu0.1"
+    },
+    {
+      "apt_policy": "util-linux:\n  Installed: 2.39.3-9ubuntu6.7\n  Candidate: 2.39.3-9ubuntu6.7\n  Version table:\n *** 2.39.3-9ubuntu6.7 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n        100 /var/lib/dpkg/status\n     2.39.3-9ubuntu6 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "87935e6e31f3619836c2976dfd3febf4c0f9a4a5b9c63a40adc77934f2ad5086",
+      "filename": "pool/main/u/util-linux/util-linux_2.39.3-9ubuntu6.7_amd64.deb",
+      "name": "util-linux",
+      "source_package_field": "util-linux",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "2.39.3-9ubuntu6.7"
+    },
+    {
+      "apt_policy": "bsdutils:\n  Installed: 1:2.39.3-9ubuntu6.7\n  Candidate: 1:2.39.3-9ubuntu6.7\n  Version table:\n *** 1:2.39.3-9ubuntu6.7 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n        100 /var/lib/dpkg/status\n     1:2.39.3-9ubuntu6 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "eed5a443b29f2e55bba5ac9a7f8e2f0f54d32133a09d74cb27ea8de0a443c493",
+      "filename": "pool/main/u/util-linux/bsdutils_2.39.3-9ubuntu6.7_amd64.deb",
+      "name": "bsdutils",
+      "source_package_field": "util-linux (2.39.3-9ubuntu6.7)",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1:2.39.3-9ubuntu6.7"
+    },
+    {
+      "apt_policy": "procps:\n  Installed: 2:4.0.4-4ubuntu3.3\n  Candidate: 2:4.0.4-4ubuntu3.3\n  Version table:\n *** 2:4.0.4-4ubuntu3.3 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        100 /var/lib/dpkg/status\n     2:4.0.4-4ubuntu3 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "08d7baeff0285804178a8ed99b49514f210d38881bd118157cd9e222646c17a5",
+      "filename": "pool/main/p/procps/procps_4.0.4-4ubuntu3.3_amd64.deb",
+      "name": "procps",
+      "source_package_field": "procps",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "2:4.0.4-4ubuntu3.3"
+    },
+    {
+      "apt_policy": "iproute2:\n  Installed: (none)\n  Candidate: 6.1.0-1ubuntu6.4\n  Version table:\n     6.1.0-1ubuntu6.4 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n     6.1.0-1ubuntu6 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "f6c91ec6dba02f8965c88f901205c7db72bc8bf38ef1fdfaaee51030dfa145ea",
+      "filename": "pool/main/i/iproute2/iproute2_6.1.0-1ubuntu6.4_amd64.deb",
+      "name": "iproute2",
+      "source_package_field": "iproute2",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "6.1.0-1ubuntu6.4"
+    },
+    {
+      "apt_policy": "openssl:\n  Installed: 3.0.13-0ubuntu3.18\n  Candidate: 3.0.13-0ubuntu3.18\n  Version table:\n *** 3.0.13-0ubuntu3.18 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n        100 /var/lib/dpkg/status\n     3.0.13-0ubuntu3 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "613feb6d98ad1d1b11738063dd075c4d1695295f4fe62e6b28ea020bedb534cd",
+      "filename": "pool/main/o/openssl/openssl_3.0.13-0ubuntu3.18_amd64.deb",
+      "name": "openssl",
+      "source_package_field": "openssl",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "3.0.13-0ubuntu3.18"
+    },
+    {
+      "apt_policy": "curl:\n  Installed: (none)\n  Candidate: 8.5.0-2ubuntu10.17\n  Version table:\n     8.5.0-2ubuntu10.17 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n     8.5.0-2ubuntu10 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "b981dd27b940902363c8d29a508971b0158e910c80600fed8b4067bad7c52faa",
+      "filename": "pool/main/c/curl/curl_8.5.0-2ubuntu10.17_amd64.deb",
+      "name": "curl",
+      "source_package_field": "curl",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "8.5.0-2ubuntu10.17"
+    },
+    {
+      "apt_policy": "wget:\n  Installed: (none)\n  Candidate: 1.21.4-1ubuntu4.6\n  Version table:\n     1.21.4-1ubuntu4.6 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n     1.21.4-1ubuntu4 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "2789f3ed752ecb402b9318b3e94799d87324678b6877ffb8c6d6f098c1fd1694",
+      "filename": "pool/main/w/wget/wget_1.21.4-1ubuntu4.6_amd64.deb",
+      "name": "wget",
+      "source_package_field": "wget",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1.21.4-1ubuntu4.6"
+    },
+    {
+      "apt_policy": "gzip:\n  Installed: 1.12-1ubuntu3.2\n  Candidate: 1.12-1ubuntu3.2\n  Version table:\n *** 1.12-1ubuntu3.2 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n        100 /var/lib/dpkg/status\n     1.12-1ubuntu3 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "4067522fbffe22672e4cf683bfc32e4a304bc872cf76f10049ab36d1a9eedb91",
+      "filename": "pool/main/g/gzip/gzip_1.12-1ubuntu3.2_amd64.deb",
+      "name": "gzip",
+      "source_package_field": "gzip",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1.12-1ubuntu3.2"
+    },
+    {
+      "apt_policy": "xz-utils:\n  Installed: (none)\n  Candidate: 5.6.1+really5.4.5-1ubuntu0.4\n  Version table:\n     5.6.1+really5.4.5-1ubuntu0.4 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n     5.6.1+really5.4.5-1 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "18ef3c30308990626cfbda8b6336ef6ef5a412d1991bdad0cdaa226fd2041ffe",
+      "filename": "pool/main/x/xz-utils/xz-utils_5.6.1+really5.4.5-1ubuntu0.4_amd64.deb",
+      "name": "xz-utils",
+      "source_package_field": "xz-utils",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "5.6.1+really5.4.5-1ubuntu0.4"
+    },
+    {
+      "apt_policy": "bzip2:\n  Installed: (none)\n  Candidate: 1.0.8-5.1ubuntu0.1\n  Version table:\n     1.0.8-5.1ubuntu0.1 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n     1.0.8-5.1 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "60fb79214dd8366fa39d7e69911294e72b9f1a4425a3d22f211359c8626e4b9e",
+      "filename": "pool/main/b/bzip2/bzip2_1.0.8-5.1ubuntu0.1_amd64.deb",
+      "name": "bzip2",
+      "source_package_field": "bzip2",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1.0.8-5.1ubuntu0.1"
+    },
+    {
+      "apt_policy": "unzip:\n  Installed: (none)\n  Candidate: 6.0-28ubuntu4.1\n  Version table:\n     6.0-28ubuntu4.1 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n     6.0-28ubuntu4 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "a505b9d491386167bd8e14e3383315a4a7d6539e4406745901ccf009a7988271",
+      "filename": "pool/main/u/unzip/unzip_6.0-28ubuntu4.1_amd64.deb",
+      "name": "unzip",
+      "source_package_field": "unzip",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "6.0-28ubuntu4.1"
+    },
+    {
+      "apt_policy": "zip:\n  Installed: (none)\n  Candidate: 3.0-13ubuntu0.3\n  Version table:\n     3.0-13ubuntu0.3 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n     3.0-13build1 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "f4a0f2b04dc371f4a0177ffabcbbcf4b5043a60b28a51419e80fabf2707361be",
+      "filename": "pool/main/z/zip/zip_3.0-13ubuntu0.3_amd64.deb",
+      "name": "zip",
+      "source_package_field": "zip",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "3.0-13ubuntu0.3"
+    },
+    {
+      "apt_policy": "patch:\n  Installed: (none)\n  Candidate: 2.7.6-7ubuntu0.24.04.2\n  Version table:\n     2.7.6-7ubuntu0.24.04.2 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n     2.7.6-7build3 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "a8741fed962a5999e88e93d41710c750efbca63ff2f47ee5e032bbbd8d526cf9",
+      "filename": "pool/main/p/patch/patch_2.7.6-7ubuntu0.24.04.2_amd64.deb",
+      "name": "patch",
+      "source_package_field": "patch",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "2.7.6-7ubuntu0.24.04.2"
+    },
+    {
+      "apt_policy": "make:\n  Installed: (none)\n  Candidate: 4.3-4.1build2\n  Version table:\n     4.3-4.1build2 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "1fe6a815b56c7b6e9ce4086a363f09444bbd0a0d30e230c453d0b78e44b57a99",
+      "filename": "pool/main/m/make-dfsg/make_4.3-4.1build2_amd64.deb",
+      "name": "make",
+      "source_package_field": "make-dfsg",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "4.3-4.1build2"
+    },
+    {
+      "apt_policy": "gawk:\n  Installed: (none)\n  Candidate: 1:5.2.1-2ubuntu0.1\n  Version table:\n     1:5.2.1-2ubuntu0.1 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n     1:5.2.1-2build3 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "baaf6853bea746485bff4ae0e506599b3c5093ebe6ec9b9584e4272f94f75b93",
+      "filename": "pool/main/g/gawk/gawk_5.2.1-2ubuntu0.1_amd64.deb",
+      "name": "gawk",
+      "source_package_field": "gawk",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1:5.2.1-2ubuntu0.1"
+    },
+    {
+      "apt_policy": "mawk:\n  Installed: 1.3.4.20240123-1build1\n  Candidate: 1.3.4.20240123-1build1\n  Version table:\n *** 1.3.4.20240123-1build1 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n        100 /var/lib/dpkg/status\n",
+      "architecture": "amd64",
+      "archive_sha256": "dc7f7f4dad4b48f6012ea65de3198d8376604afef39f06d65ec6167740e203c9",
+      "filename": "pool/main/m/mawk/mawk_1.3.4.20240123-1build1_amd64.deb",
+      "name": "mawk",
+      "source_package_field": "mawk",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1.3.4.20240123-1build1"
+    },
+    {
+      "apt_policy": "dash:\n  Installed: 0.5.12-6ubuntu5\n  Candidate: 0.5.12-6ubuntu5\n  Version table:\n *** 0.5.12-6ubuntu5 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n        100 /var/lib/dpkg/status\n",
+      "architecture": "amd64",
+      "archive_sha256": "e97728d8deaa51300255f0572bbd68b9549e0894a184c056dc420fc4e0ba0781",
+      "filename": "pool/main/d/dash/dash_0.5.12-6ubuntu5_amd64.deb",
+      "name": "dash",
+      "source_package_field": "dash",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "0.5.12-6ubuntu5"
+    },
+    {
+      "apt_policy": "less:\n  Installed: (none)\n  Candidate: 590-2ubuntu2.1\n  Version table:\n     590-2ubuntu2.1 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n     590-2ubuntu2 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "f26481c7f5e492e7536f9e75a9aa237f4772b637cdc933f356bc567e180b8a39",
+      "filename": "pool/main/l/less/less_590-2ubuntu2.1_amd64.deb",
+      "name": "less",
+      "source_package_field": "less",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "590-2ubuntu2.1"
+    },
+    {
+      "apt_policy": "libc-bin:\n  Installed: 2.39-0ubuntu8.13\n  Candidate: 2.39-0ubuntu8.14\n  Version table:\n     2.39-0ubuntu8.14 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n *** 2.39-0ubuntu8.13 100\n        100 /var/lib/dpkg/status\n     2.39-0ubuntu8 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "0e0338d2f768c6956f36de80d2687a78f383039aed87858460480026529e712b",
+      "filename": "pool/main/g/glibc/libc-bin_2.39-0ubuntu8.14_amd64.deb",
+      "name": "libc-bin",
+      "source_package_field": "glibc",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "2.39-0ubuntu8.14"
+    },
+    {
+      "apt_policy": "debianutils:\n  Installed: 5.17build1\n  Candidate: 5.17build1\n  Version table:\n *** 5.17build1 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n        100 /var/lib/dpkg/status\n",
+      "architecture": "amd64",
+      "archive_sha256": "1047a9a57018e18531f76e5b00e226a68554b6f1d147f2a5c1b32518c7b20636",
+      "filename": "pool/main/d/debianutils/debianutils_5.17build1_amd64.deb",
+      "name": "debianutils",
+      "source_package_field": "debianutils",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "5.17build1"
+    },
+    {
+      "apt_policy": "ncurses-bin:\n  Installed: 6.4+20240113-1ubuntu2.2\n  Candidate: 6.4+20240113-1ubuntu2.2\n  Version table:\n *** 6.4+20240113-1ubuntu2.2 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n        100 /var/lib/dpkg/status\n     6.4+20240113-1ubuntu2 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "897a9d87aebfd92ed47223faef6ce40fa19196309ee98cfd8479ed38e5f75773",
+      "filename": "pool/main/n/ncurses/ncurses-bin_6.4+20240113-1ubuntu2.2_amd64.deb",
+      "name": "ncurses-bin",
+      "source_package_field": "ncurses",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "6.4+20240113-1ubuntu2.2"
+    },
+    {
+      "apt_policy": "passwd:\n  Installed: 1:4.13+dfsg1-4ubuntu3.2\n  Candidate: 1:4.13+dfsg1-4ubuntu3.4\n  Version table:\n     1:4.13+dfsg1-4ubuntu3.4 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n *** 1:4.13+dfsg1-4ubuntu3.2 100\n        100 /var/lib/dpkg/status\n     1:4.13+dfsg1-4ubuntu3 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "58a25490f051a4e0d40407d908d619c60c0dfecf23fa6bc1fb8af3c93227a892",
+      "filename": "pool/main/s/shadow/passwd_4.13+dfsg1-4ubuntu3.4_amd64.deb",
+      "name": "passwd",
+      "source_package_field": "shadow",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1:4.13+dfsg1-4ubuntu3.4"
+    },
+    {
+      "apt_policy": "login:\n  Installed: 1:4.13+dfsg1-4ubuntu3.2\n  Candidate: 1:4.13+dfsg1-4ubuntu3.4\n  Version table:\n     1:4.13+dfsg1-4ubuntu3.4 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n *** 1:4.13+dfsg1-4ubuntu3.2 100\n        100 /var/lib/dpkg/status\n     1:4.13+dfsg1-4ubuntu3 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "6b746d6b5a1181d3b966edcaa7c7fa7cdeda5049153ba6f41cfeedae973616b0",
+      "filename": "pool/main/s/shadow/login_4.13+dfsg1-4ubuntu3.4_amd64.deb",
+      "name": "login",
+      "source_package_field": "shadow",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1:4.13+dfsg1-4ubuntu3.4"
+    },
+    {
+      "apt_policy": "hostname:\n  Installed: 3.23+nmu2ubuntu2\n  Candidate: 3.23+nmu2ubuntu2\n  Version table:\n *** 3.23+nmu2ubuntu2 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n        100 /var/lib/dpkg/status\n",
+      "architecture": "amd64",
+      "archive_sha256": "c9b3109d868c1e5a26f0bd10e005171420d83f6da84a527aa6293bc350892504",
+      "filename": "pool/main/h/hostname/hostname_3.23+nmu2ubuntu2_amd64.deb",
+      "name": "hostname",
+      "source_package_field": "hostname",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "3.23+nmu2ubuntu2"
+    },
+    {
+      "apt_policy": "iputils-ping:\n  Installed: (none)\n  Candidate: 3:20240117-1ubuntu0.1\n  Version table:\n     3:20240117-1ubuntu0.1 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n     3:20240117-1build1 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "6d9674cc32e110bb6bb26555f5be13381ee839466f2544b284b2b13572482de7",
+      "filename": "pool/main/i/iputils/iputils-ping_20240117-1ubuntu0.1_amd64.deb",
+      "name": "iputils-ping",
+      "source_package_field": "iputils",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "3:20240117-1ubuntu0.1"
+    },
+    {
+      "apt_policy": "e2fsprogs:\n  Installed: 1.47.0-2.4~exp1ubuntu4.1\n  Candidate: 1.47.0-2.4~exp1ubuntu4.1\n  Version table:\n *** 1.47.0-2.4~exp1ubuntu4.1 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        100 /var/lib/dpkg/status\n     1.47.0-2.4~exp1ubuntu4 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "1d0fb19dcf14316d04602260871dba3c1441c0ecf3c3bde54eacba35dcc5a40b",
+      "filename": "pool/main/e/e2fsprogs/e2fsprogs_1.47.0-2.4~exp1ubuntu4.1_amd64.deb",
+      "name": "e2fsprogs",
+      "source_package_field": "e2fsprogs",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1.47.0-2.4~exp1ubuntu4.1"
+    },
+    {
+      "apt_policy": "gcc-13-x86-64-linux-gnu:\n  Installed: (none)\n  Candidate: 13.3.0-6ubuntu2~24.04.2\n  Version table:\n     13.3.0-6ubuntu2~24.04.2 500\n        500 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages\n        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages\n     13.2.0-23ubuntu4 500\n        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "473138991ceb188c8e2c8f474221d8c60401ea2875a8765847163958b64da60e",
+      "filename": "pool/main/g/gcc-13/gcc-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04.2_amd64.deb",
+      "name": "gcc-13-x86-64-linux-gnu",
+      "source_package_field": "gcc-13",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "13.3.0-6ubuntu2~24.04.2"
+    }
+  ],
+  "reference_regular_paths": 406,
+  "scope": "generic public packages only; archive expected digest obtained from isolated official APT index after authenticated apt update; no private target input; source lineage not inferred",
+  "status": "COMPLETE"
+}
