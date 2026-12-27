@@ -1,0 +1,140 @@
+{
+  "counts_by_status": {
+    "APT_INDEX_AND_PAYLOAD_SHA256_MATCH": 13
+  },
+  "packages": [
+    {
+      "apt_policy": "git:\n  Installed: (none)\n  Candidate: 1:2.47.3-0+deb13u1\n  Version table:\n     1:2.47.3-0+deb13u1 500\n        500 http://deb.debian.org/debian trixie/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "3e35662fd5c46add561703e54031a1d8ad9df45811927689f0a51122b13be722",
+      "filename": "pool/main/g/git/git_2.47.3-0+deb13u1_amd64.deb",
+      "name": "git",
+      "source_package_field": "git",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1:2.47.3-0+deb13u1"
+    },
+    {
+      "apt_policy": "coreutils:\n  Installed: 9.7-3\n  Candidate: 9.7-3\n  Version table:\n *** 9.7-3 500\n        500 http://deb.debian.org/debian trixie/main amd64 Packages\n        100 /var/lib/dpkg/status\n",
+      "architecture": "amd64",
+      "archive_sha256": "1299ab6f9389a288eb2f5f3dd222c26cc777b9a2d5ecb6ee4cbd340cebcdada2",
+      "filename": "pool/main/c/coreutils/coreutils_9.7-3_amd64.deb",
+      "name": "coreutils",
+      "source_package_field": "coreutils",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "9.7-3"
+    },
+    {
+      "apt_policy": "file:\n  Installed: (none)\n  Candidate: 1:5.46-5\n  Version table:\n     1:5.46-5 500\n        500 http://deb.debian.org/debian trixie/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "5b980b02a7d91aab9cb50c65ac7e059678a36d36ed626ec52506442f4501a1a7",
+      "filename": "pool/main/f/file/file_5.46-5_amd64.deb",
+      "name": "file",
+      "source_package_field": "file",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1:5.46-5"
+    },
+    {
+      "apt_policy": "tar:\n  Installed: 1.35+dfsg-3.1\n  Candidate: 1.35+dfsg-3.1\n  Version table:\n *** 1.35+dfsg-3.1 500\n        500 http://deb.debian.org/debian trixie/main amd64 Packages\n        100 /var/lib/dpkg/status\n",
+      "architecture": "amd64",
+      "archive_sha256": "214c02e1aa291076a3147b8a4c4cae02fadf4c67df629186e3e313726faef1de",
+      "filename": "pool/main/t/tar/tar_1.35+dfsg-3.1_amd64.deb",
+      "name": "tar",
+      "source_package_field": "tar",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1.35+dfsg-3.1"
+    },
+    {
+      "apt_policy": "binutils:\n  Installed: (none)\n  Candidate: 2.44-3\n  Version table:\n     2.44-3 500\n        500 http://deb.debian.org/debian trixie/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "6bc08c02539ba53b5e748142397144c499f9b20b5fa9bb56431545db124addeb",
+      "filename": "pool/main/b/binutils/binutils_2.44-3_amd64.deb",
+      "name": "binutils",
+      "source_package_field": "binutils",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "2.44-3"
+    },
+    {
+      "apt_policy": "binutils-x86-64-linux-gnu:\n  Installed: (none)\n  Candidate: 2.44-3\n  Version table:\n     2.44-3 500\n        500 http://deb.debian.org/debian trixie/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "e6741ce95ff0f7a131c8d9faa3528ccbbc453078bbc62a97da81340ed7462c53",
+      "filename": "pool/main/b/binutils/binutils-x86-64-linux-gnu_2.44-3_amd64.deb",
+      "name": "binutils-x86-64-linux-gnu",
+      "source_package_field": "binutils",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "2.44-3"
+    },
+    {
+      "apt_policy": "gcc:\n  Installed: (none)\n  Candidate: 4:14.2.0-1\n  Version table:\n     4:14.2.0-1 500\n        500 http://deb.debian.org/debian trixie/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "eee65c41a441c57c05f754ced1b9d093956966a1c7da9938c3ec00d3dc2f905d",
+      "filename": "pool/main/g/gcc-defaults/gcc_14.2.0-1_amd64.deb",
+      "name": "gcc",
+      "source_package_field": "gcc-defaults (1.220)",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "4:14.2.0-1"
+    },
+    {
+      "apt_policy": "zstd:\n  Installed: (none)\n  Candidate: 1.5.7+dfsg-1+deb13u1\n  Version table:\n     1.5.7+dfsg-1+deb13u1 500\n        500 http://deb.debian.org/debian-security trixie-security/main amd64 Packages\n     1.5.7+dfsg-1 500\n        500 http://deb.debian.org/debian trixie/main amd64 Packages\n",
+      "architecture": "amd64",
+      "archive_sha256": "eec2690bbe69b317ae9adda028e87e44b60e11b39aeca44b83e325a765cc4a0a",
+      "filename": "pool/updates/main/libz/libzstd/zstd_1.5.7+dfsg-1+deb13u1_amd64.deb",
+      "name": "zstd",
+      "source_package_field": "libzstd",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1.5.7+dfsg-1+deb13u1"
+    },
+    {
+      "apt_policy": "bash:\n  Installed: 5.2.37-2+b10\n  Candidate: 5.2.37-2+b10\n  Version table:\n *** 5.2.37-2+b10 500\n        500 http://deb.debian.org/debian trixie/main amd64 Packages\n        100 /var/lib/dpkg/status\n",
+      "architecture": "amd64",
+      "archive_sha256": "2fd7b04f1b7caa29c4e683f5216e6af354a41e3cdcf6e75394d7cda680f9ab82",
+      "filename": "pool/main/b/bash/bash_5.2.37-2+b10_amd64.deb",
+      "name": "bash",
+      "source_package_field": "bash (5.2.37-2)",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "5.2.37-2+b10"
+    },
+    {
+      "apt_policy": "findutils:\n  Installed: 4.10.0-3\n  Candidate: 4.10.0-3\n  Version table:\n *** 4.10.0-3 500\n        500 http://deb.debian.org/debian trixie/main amd64 Packages\n        100 /var/lib/dpkg/status\n",
+      "architecture": "amd64",
+      "archive_sha256": "3edf02b016456b6a98cefdbab99c5ce6f829b786f63affe970badea221aecfc7",
+      "filename": "pool/main/f/findutils/findutils_4.10.0-3_amd64.deb",
+      "name": "findutils",
+      "source_package_field": "findutils",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "4.10.0-3"
+    },
+    {
+      "apt_policy": "grep:\n  Installed: 3.11-4\n  Candidate: 3.11-4\n  Version table:\n *** 3.11-4 500\n        500 http://deb.debian.org/debian trixie/main amd64 Packages\n        100 /var/lib/dpkg/status\n",
+      "architecture": "amd64",
+      "archive_sha256": "2d78ed07d86a530ebf538f05cb2415f37c8daf908596bc32fc2563cc7e88c55a",
+      "filename": "pool/main/g/grep/grep_3.11-4_amd64.deb",
+      "name": "grep",
+      "source_package_field": "grep",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "3.11-4"
+    },
+    {
+      "apt_policy": "sed:\n  Installed: 4.9-2+deb13u1\n  Candidate: 4.9-2+deb13u1\n  Version table:\n *** 4.9-2+deb13u1 500\n        500 http://deb.debian.org/debian trixie/main amd64 Packages\n        100 /var/lib/dpkg/status\n",
+      "architecture": "amd64",
+      "archive_sha256": "7071270ed4f6adda55bc4f926347fb847bacaffbdee3dff917bc6006ed7e3775",
+      "filename": "pool/main/s/sed/sed_4.9-2+deb13u1_amd64.deb",
+      "name": "sed",
+      "source_package_field": "sed",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "4.9-2+deb13u1"
+    },
+    {
+      "apt_policy": "diffutils:\n  Installed: 1:3.10-4\n  Candidate: 1:3.10-4\n  Version table:\n *** 1:3.10-4 500\n        500 http://deb.debian.org/debian trixie/main amd64 Packages\n        100 /var/lib/dpkg/status\n",
+      "architecture": "amd64",
+      "archive_sha256": "d3412669f7ae53ba895c3a509620ea7494ec1a36faa204c5215442ced381a479",
+      "filename": "pool/main/d/diffutils/diffutils_3.10-4_amd64.deb",
+      "name": "diffutils",
+      "source_package_field": "diffutils",
+      "status": "APT_INDEX_AND_PAYLOAD_SHA256_MATCH",
+      "version": "1:3.10-4"
+    }
+  ],
+  "reference_regular_paths": 153,
+  "scope": "generic public packages only; archive expected digest obtained from isolated official APT index after authenticated apt update; no private target input; source lineage not inferred",
+  "status": "COMPLETE"
+}
