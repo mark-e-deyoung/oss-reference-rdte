@@ -1,0 +1,1274 @@
+{
+  "archive_sha256": "2dca56d5ca873d575e4b16598554a5423fc7828419c18a4a507993dfa8f2fcde",
+  "artifact_id": 17973474799,
+  "head_sha": "33cf8e190b10bace964a796c1e4f089483f2e4e9",
+  "index_receipts": {
+    "index-ok.txt": "2026-12-27T11:58:39Z\n",
+    "index.sha256": "367ef5a199485c580e7fec704b1fd21bc56014400ddeb43f6a1bf8ba25b015ac  /tmp/vendor-reference-lists/cli.github.com_packages_dists_stable_InRelease\n",
+    "key-fingerprint.txt": "pub:e:4096:1:23F3D4EA75716059:1662463626:1788612228::-:::sc::::::23::0:\nfpr:::::::::2C6106201985B60E6C7AC87323F3D4EA75716059:\nuid:e::::1725540228::8112F49127753770F34E73A49614E0AFC050A705::GitHub CLI <opensource+cli@github.com>::::::::::0:\nsub:e:4096:1:E5FAF19590714157:1662463626:1788612228:::::e::::::23:\nfpr:::::::::5700BAB26C8DE75F3EE323FEE5FAF19590714157:\npub:-:4096:1:5612B36462313325:1775559160:::-:::scESC::::::23::0:\nfpr:::::::::7F38BBB59D064DBCB3D84D725612B36462313325:\nuid:-::::1775559160::8112F49127753770F34E73A49614E0AFC050A705::GitHub CLI <opensource+cli@github.com>::::::::::0:\nsub:-:4096:1:F4CAB2C46C97E579:1775559160::::::e::::::23:\nfpr:::::::::B84252FAAA164D9EBEA2E2C1F4CAB2C46C97E579:\n",
+    "key.sha256": "6084d5d7bd8e288441e0e94fc6275570895da18e6751f70f057485dc2d1a811b  /tmp/vendor-reference-key.gpg\n",
+    "update.log": "Get:1 https://cli.github.com/packages stable InRelease [3917 B]\nGet:2 https://cli.github.com/packages stable/main amd64 Packages [356 B]\nFetched 4273 B in 0s (35.7 kB/s)\nReading package lists...\n",
+    "vendor-reference.conf": "Dir::Etc::sourcelist \"/tmp/vendor-reference.list\";\nDir::Etc::sourceparts \"-\";\nDir::State::Lists \"/tmp/vendor-reference-lists\";\nAPT::Update::Error-Mode \"any\";\nAcquire::AllowInsecureRepositories \"false\";\nAcquire::AllowDowngradeToInsecureRepositories \"false\";\nAPT::Get::AllowUnauthenticated \"false\";\nAcquire::Check-Valid-Until \"true\";\n",
+    "vendor-reference.list": "deb [arch=amd64 signed-by=/tmp/vendor-reference-key.gpg] https://cli.github.com/packages stable main\n"
+  },
+  "keyring_pin_source": "https://github.com/cli/cli/blob/trunk/docs/install_linux.md",
+  "run_id": 52105034648,
+  "summary": {
+    "reference_regular_paths_all_payload": 248,
+    "status": "COMPLETE",
+    "trust": "Vendor key retrieved by HTTPS from official vendor URL; APT signed index validated against that key, fingerprint recorded; keyring SHA256 pinned to published vendor documentation; not independently established offline. No subject inputs or target execution.",
+    "versions": [
+      {
+        "archive_sha256": "76a64c047e63e296c7dc193ec56918dd852b6da8f1dbeeab5e60eb1faed01b7f",
+        "payload": {
+          "archive_sha256": "76a64c047e63e296c7dc193ec56918dd852b6da8f1dbeeab5e60eb1faed01b7f",
+          "files": {
+            "usr/bin/gh": {
+              "kind": "regular",
+              "sha256": "2b97bfda7384af0f6015b4dbe90e5179e85d875e0f074d83b29a38c62ac11bba",
+              "size": 41722016
+            },
+            "usr/share/bash-completion/completions/gh": {
+              "kind": "regular",
+              "sha256": "bedb7a78703840afe96a17e60b4c717ffc638aa5cf5760dc262ea337f580ecf5",
+              "size": 15913
+            },
+            "usr/share/fish/vendor_completions.d/gh.fish": {
+              "kind": "regular",
+              "sha256": "6810a63e6fdcd05e59c3573382db74b7f0529952c23abf8af4bd6e6f15e130f9",
+              "size": 9325
+            },
+            "usr/share/man/man1/gh-agent-task-create.1": {
+              "kind": "regular",
+              "sha256": "e461abc521d75434e8e511c11585843289d1540def782654f68fdf26f7d9427a",
+              "size": 1811
+            },
+            "usr/share/man/man1/gh-agent-task-list.1": {
+              "kind": "regular",
+              "sha256": "aa6b6b0b682eb824427925f8094eb078d8455582a8ea96ff1d0c6cd7c6a1dbf4",
+              "size": 1116
+            },
+            "usr/share/man/man1/gh-agent-task-view.1": {
+              "kind": "regular",
+              "sha256": "d824100513930e1ca8a54bd4856261a84258a75b8cc5e5a104b64c455fcfc505",
+              "size": 1798
+            },
+            "usr/share/man/man1/gh-agent-task.1": {
+              "kind": "regular",
+              "sha256": "8dbd2d2df328f1c4b0ec963ae3269ee0841db1333eb35e5de684325db770d24a",
+              "size": 1229
+            },
+            "usr/share/man/man1/gh-alias-delete.1": {
+              "kind": "regular",
+              "sha256": "28600f8c092fb00b1ff23aa2379b5046ffeb608a9b9df835cff48d76bcd41832",
+              "size": 497
+            },
+            "usr/share/man/man1/gh-alias-import.1": {
+              "kind": "regular",
+              "sha256": "7dcb564c49779fb6077b1c3d3c80ef434815dbac7d4cf1e73154a60e4309cf20",
+              "size": 1347
+            },
+            "usr/share/man/man1/gh-alias-list.1": {
+              "kind": "regular",
+              "sha256": "38b0aa8670b8736220572f86edea755d5e317fc77fad76cf9965127f2d46d918",
+              "size": 535
+            },
+            "usr/share/man/man1/gh-alias-set.1": {
+              "kind": "regular",
+              "sha256": "e4c079ff183dcea016bbfd0e6ed763a5ad526f2cc0fbf163a26aa20902e59ea3",
+              "size": 2033
+            },
+            "usr/share/man/man1/gh-alias.1": {
+              "kind": "regular",
+              "sha256": "fbb8e4011a272c8c87f654bf4cf76e0da53206fb2c92e47f06a2b31f1e64b160",
+              "size": 815
+            },
+            "usr/share/man/man1/gh-api.1": {
+              "kind": "regular",
+              "sha256": "289a24e39865fba8d1d4db3c57bd6b476d51bf8c6e3c1c1539185253364fe9c4",
+              "size": 7611
+            },
+            "usr/share/man/man1/gh-attestation-download.1": {
+              "kind": "regular",
+              "sha256": "8492f2d635e67a1406926a97d77a6f356ba470dd1e563a83c681429bd704cfee",
+              "size": 2790
+            },
+            "usr/share/man/man1/gh-attestation-trusted-root.1": {
+              "kind": "regular",
+              "sha256": "e55064fd68b22e0d5df45108f7487c5bb63e5fcc92bbbad41d818078663cce22",
+              "size": 1916
+            },
+            "usr/share/man/man1/gh-attestation-verify.1": {
+              "kind": "regular",
+              "sha256": "2ec92843862559c97dd15acb7dd9e97b6abbaadebde8c986a3f80fb416e5db0b",
+              "size": 9208
+            },
+            "usr/share/man/man1/gh-attestation.1": {
+              "kind": "regular",
+              "sha256": "c13e17bfaefddb40797b7e8a269e8da3440e7e0b0558c433a08601dabeb7f290",
+              "size": 838
+            },
+            "usr/share/man/man1/gh-auth-login.1": {
+              "kind": "regular",
+              "sha256": "3208e521ae19fb3ac489b01d627d4e67e56ea46e0448f32e706f4be1742996e1",
+              "size": 4559
+            },
+            "usr/share/man/man1/gh-auth-logout.1": {
+              "kind": "regular",
+              "sha256": "c7072292a8c1693a7376be8d366bc5566b86175c726117831a3b01ee16d5d1e7",
+              "size": 2114
+            },
+            "usr/share/man/man1/gh-auth-refresh.1": {
+              "kind": "regular",
+              "sha256": "34bb5b1d8e7ea90d41158d50977c87ecdde3cff278ee6ef68ce499c51572fdcb",
+              "size": 3638
+            },
+            "usr/share/man/man1/gh-auth-setup-git.1": {
+              "kind": "regular",
+              "sha256": "96f7cdcf663578e9b831df70b6d8a1378662c2fcf1daaf669f6403fdb52df2f8",
+              "size": 1482
+            },
+            "usr/share/man/man1/gh-auth-status.1": {
+              "kind": "regular",
+              "sha256": "64af320cda45d7557c63ec6368d457b8eacd86b9834e73298e132e3eb055f58b",
+              "size": 2595
+            },
+            "usr/share/man/man1/gh-auth-switch.1": {
+              "kind": "regular",
+              "sha256": "82ba2b06f869f20dc9ae86536d074923e400b10b818b60f690ec782d064cf48a",
+              "size": 1355
+            },
+            "usr/share/man/man1/gh-auth-token.1": {
+              "kind": "regular",
+              "sha256": "3ce6139e585d24835357915183f68f863e634e108eb84fdffc77283aa534056d",
+              "size": 1340
+            },
+            "usr/share/man/man1/gh-auth.1": {
+              "kind": "regular",
+              "sha256": "37b9e96b7c6b99d9c81dab59f8df0949ac783c5b418bc642f14e8d2d9042968a",
+              "size": 948
+            },
+            "usr/share/man/man1/gh-browse.1": {
+              "kind": "regular",
+              "sha256": "7adb8e2dbc3d6a90b73ef7144580aa8b273e47c72b691764ae260549e084ae1d",
+              "size": 2152
+            },
+            "usr/share/man/man1/gh-cache-delete.1": {
+              "kind": "regular",
+              "sha256": "45aed60afdd4b154c36bc8fe122886f6d891db006f372c5635091b9a0fbf4648",
+              "size": 1776
+            },
+            "usr/share/man/man1/gh-cache-list.1": {
+              "kind": "regular",
+              "sha256": "e9a4ab057606b95cbc2f610570ed649efd00f39a4ebfed26b16942c8559ef2b6",
+              "size": 2152
+            },
+            "usr/share/man/man1/gh-cache.1": {
+              "kind": "regular",
+              "sha256": "26c58881f11bbddadd96f07de2f243891e96ec542fbdb287523a5d6bda25803b",
+              "size": 803
+            },
+            "usr/share/man/man1/gh-codespace-code.1": {
+              "kind": "regular",
+              "sha256": "3ea0657b68e3d72c0e4021222bf62e5ef834ce51cb0db51e9c41b4e00e23c332",
+              "size": 886
+            },
+            "usr/share/man/man1/gh-codespace-cp.1": {
+              "kind": "regular",
+              "sha256": "1053061867f9d44197a903398ba611e4a75eaeedd5b14a2f355f4859e8108477",
+              "size": 3737
+            },
+            "usr/share/man/man1/gh-codespace-create.1": {
+              "kind": "regular",
+              "sha256": "3a545ecf07ca087b2542881052591f4ce99d85bb3f28aaea116aa54914df3aff",
+              "size": 1631
+            },
+            "usr/share/man/man1/gh-codespace-delete.1": {
+              "kind": "regular",
+              "sha256": "aab00d687bf2ace5cf667ba83bd10b64659753d6f7be3558346995189ec35085",
+              "size": 1459
+            },
+            "usr/share/man/man1/gh-codespace-edit.1": {
+              "kind": "regular",
+              "sha256": "ec788e6c920c055d88c540c04285770f653dbec8329293fd50113f9daacdc5fc",
+              "size": 883
+            },
+            "usr/share/man/man1/gh-codespace-jupyter.1": {
+              "kind": "regular",
+              "sha256": "45d9aaea80e2e60e766a7846a574bc6b404ac9cc4c26f884a70ff508fce8f219",
+              "size": 749
+            },
+            "usr/share/man/man1/gh-codespace-list.1": {
+              "kind": "regular",
+              "sha256": "d130fd70b6dd8f7a505561852da7b33bc28375c04c356533a225d092408d034f",
+              "size": 1585
+            },
+            "usr/share/man/man1/gh-codespace-logs.1": {
+              "kind": "regular",
+              "sha256": "abaee33304cdcb8d1250d850617b470cfd1e2a75bb42e983c5f317323976c94d",
+              "size": 786
+            },
+            "usr/share/man/man1/gh-codespace-ports-forward.1": {
+              "kind": "regular",
+              "sha256": "f3476d84749f58552f3cb4ebdbd77e6954ea2669f623c63dc7cff1dd910e996e",
+              "size": 1075
+            },
+            "usr/share/man/man1/gh-codespace-ports-visibility.1": {
+              "kind": "regular",
+              "sha256": "177ce0cc2ced67dc3a529712bf2db1fefdf863a00e4f395be7f1b193898f707f",
+              "size": 944
+            },
+            "usr/share/man/man1/gh-codespace-ports.1": {
+              "kind": "regular",
+              "sha256": "551b7ab3749d721e819e9a6a5c09e1e3f95d4edea550978d6242d2044e7ed8a8",
+              "size": 1257
+            },
+            "usr/share/man/man1/gh-codespace-rebuild.1": {
+              "kind": "regular",
+              "sha256": "1ac2578bd0d26d786e0655f6acc00b5135373d9e89bd01482e5eef31a59fe1dd",
+              "size": 1019
+            },
+            "usr/share/man/man1/gh-codespace-ssh.1": {
+              "kind": "regular",
+              "sha256": "c59995a67baf04622c9c8e1caaa8ea8b3a53ee89df3c989f98754c74732d9706",
+              "size": 2865
+            },
+            "usr/share/man/man1/gh-codespace-stop.1": {
+              "kind": "regular",
+              "sha256": "ce5963b7605637433d781471fc699be4d9febf6f55538d414b003f04e568d8a5",
+              "size": 923
+            },
+            "usr/share/man/man1/gh-codespace-view.1": {
+              "kind": "regular",
+              "sha256": "b73b0be8a099704184332099a3e1a822c8ce1803dd361e01033b821ddc90ad5b",
+              "size": 1764
+            },
+            "usr/share/man/man1/gh-codespace.1": {
+              "kind": "regular",
+              "sha256": "ae29a19e32d03b164bceda56fe567062e966b699b8d955b2796ca9fc6fe5b4e4",
+              "size": 1231
+            },
+            "usr/share/man/man1/gh-completion.1": {
+              "kind": "regular",
+              "sha256": "4ea000fab9407697d42e67630d8f6858028fb74da6be24ae82706a23be6aa0b3",
+              "size": 1940
+            },
+            "usr/share/man/man1/gh-config-clear-cache.1": {
+              "kind": "regular",
+              "sha256": "3e9c32f06c017b1cd0d9f0fd3eb341fd3c68ce6dcb2437d5074b2d6e9ff4db8f",
+              "size": 519
+            },
+            "usr/share/man/man1/gh-config-get.1": {
+              "kind": "regular",
+              "sha256": "b5f842909c8f5738ff940c8a7097de7685dd238b47042a4f1dc5c588319fcb0e",
+              "size": 586
+            },
+            "usr/share/man/man1/gh-config-list.1": {
+              "kind": "regular",
+              "sha256": "cfa9c562d2637a78258127c4fead6d2e633a5e97c821d8a38a391f53b855e5ad",
+              "size": 565
+            },
+            "usr/share/man/man1/gh-config-set.1": {
+              "kind": "regular",
+              "sha256": "e779c2f3cc2f62fafd8dd19f91869618500983e265e3a0c0304b8ed98c2f2743",
+              "size": 787
+            },
+            "usr/share/man/man1/gh-config.1": {
+              "kind": "regular",
+              "sha256": "4cd8751b2a4ec222f043fa79c7ebd06d0fd24de95a3632c20c0b248160ad7019",
+              "size": 2878
+            },
+            "usr/share/man/man1/gh-copilot.1": {
+              "kind": "regular",
+              "sha256": "d74e6b94ee9e10fa56e3bb99917d75cf17c88020b0c6f72e4e00b0f699bd6938",
+              "size": 1463
+            },
+            "usr/share/man/man1/gh-discussion-comment.1": {
+              "kind": "regular",
+              "sha256": "00b9f112c030276a3796700c5c318f522967de210b6cc7a3dc23e5d46f95930a",
+              "size": 2421
+            },
+            "usr/share/man/man1/gh-discussion-create.1": {
+              "kind": "regular",
+              "sha256": "b4cc29d4fd7b09fa0dff2ef2704cc2f8dc581e4179927aed5581ab2d7ef87e8a",
+              "size": 1459
+            },
+            "usr/share/man/man1/gh-discussion-edit.1": {
+              "kind": "regular",
+              "sha256": "34d4e74f38ba2ed9e26d5d9f0f23fe2d9c8a4301abbd7a3450cb156877bf151c",
+              "size": 1624
+            },
+            "usr/share/man/man1/gh-discussion-list.1": {
+              "kind": "regular",
+              "sha256": "c3e6180a991e15a1d8287a643230593f18a25678967ba898976e4a33b56bbfd1",
+              "size": 2642
+            },
+            "usr/share/man/man1/gh-discussion-view.1": {
+              "kind": "regular",
+              "sha256": "13b8a0f46d74a49184f00dab0a92036a3fb38fde82e7909048a09b4c8e3aa74c",
+              "size": 3253
+            },
+            "usr/share/man/man1/gh-discussion.1": {
+              "kind": "regular",
+              "sha256": "76e109e8b74ec7ccf233602d2d83efe3f1c30e707666fbc5a976a27ac4965332",
+              "size": 1256
+            },
+            "usr/share/man/man1/gh-event-listen.1": {
+              "kind": "regular",
+              "sha256": "d1de3903a161712668240edac95222bdcb902d7d2e71b981cba20f49fd474490",
+              "size": 5224
+            },
+            "usr/share/man/man1/gh-event-subscription-create.1": {
+              "kind": "regular",
+              "sha256": "23f00e145c49915a068a348d5b7bc01e47a564195b371550b5935108d65055dc",
+              "size": 2690
+            },
+            "usr/share/man/man1/gh-event-subscription-delete.1": {
+              "kind": "regular",
+              "sha256": "9a9dcd7a17e05acd15e9ab69d402d46ef7a4e2c6f7aea29fe2fd2bf8359d32a7",
+              "size": 819
+            },
+            "usr/share/man/man1/gh-event-subscription-list.1": {
+              "kind": "regular",
+              "sha256": "630a68f0ec412d2c1254da55036a4b2222197912b65ed723fb2eafa575ca9500",
+              "size": 1252
+            },
+            "usr/share/man/man1/gh-event-subscription-view.1": {
+              "kind": "regular",
+              "sha256": "126bbed072b220fe521c80c209e01d692e05f82934a5483eb665eafb65bc36be",
+              "size": 1096
+            },
+            "usr/share/man/man1/gh-event-subscription.1": {
+              "kind": "regular",
+              "sha256": "d88c23ce6200c11d3eba9276435770e986c25972880deaeb6ccff1692f8e8cc0",
+              "size": 1103
+            },
+            "usr/share/man/man1/gh-event.1": {
+              "kind": "regular",
+              "sha256": "2feae0e0b74751bf70b2d1f652181b32f1e4d2d92866ae8c5f3c82c82726846d",
+              "size": 885
+            },
+            "usr/share/man/man1/gh-extension-browse.1": {
+              "kind": "regular",
+              "sha256": "c762d0253d2d0b1035a5a76c4cb2a042eb094481d67387af96d84a5aa6329d6a",
+              "size": 1347
+            },
+            "usr/share/man/man1/gh-extension-create.1": {
+              "kind": "regular",
+              "sha256": "a3cee5daa14005b54078d0fc41b6914d350e60285b3acc9e112bc8026ef6857b",
+              "size": 1095
+            },
+            "usr/share/man/man1/gh-extension-exec.1": {
+              "kind": "regular",
+              "sha256": "75d92c4b84decbc0e4fa3f103845c45a128c2e2d1122ee2a30a25743d630864b",
+              "size": 923
+            },
+            "usr/share/man/man1/gh-extension-install.1": {
+              "kind": "regular",
+              "sha256": "dee863867b04e18e2aa379e8e982b8f7d499088e9d1b0b10272dffc77bc2b310",
+              "size": 2758
+            },
+            "usr/share/man/man1/gh-extension-list.1": {
+              "kind": "regular",
+              "sha256": "ee3ae64365e9a12812a04977b93e8099fe64e27de34d095bd36171ebad2dfb40",
+              "size": 514
+            },
+            "usr/share/man/man1/gh-extension-remove.1": {
+              "kind": "regular",
+              "sha256": "d643ce883811e0cf85477455d71dfa52240aed42a57e24d9510c09cc203495c2",
+              "size": 544
+            },
+            "usr/share/man/man1/gh-extension-search.1": {
+              "kind": "regular",
+              "sha256": "4312deee30622091e588865d662beda80941b8501c8e7293dcda81994e2e9158",
+              "size": 3408
+            },
+            "usr/share/man/man1/gh-extension-upgrade.1": {
+              "kind": "regular",
+              "sha256": "8bf8583e83f98f9cacee504390b66ada2a7678b9654e00fcdaf890a67cfc0fbe",
+              "size": 615
+            },
+            "usr/share/man/man1/gh-extension.1": {
+              "kind": "regular",
+              "sha256": "d00289d43385c1d2271365e56abf291fbbdf55c78624e73ee967d400ea9ae0e4",
+              "size": 2071
+            },
+            "usr/share/man/man1/gh-gist-clone.1": {
+              "kind": "regular",
+              "sha256": "e41773c7a44990bcc45b7018c415589555fb6b1eac1b5b49e21a719ad44d43af",
+              "size": 794
+            },
+            "usr/share/man/man1/gh-gist-create.1": {
+              "kind": "regular",
+              "sha256": "35d9233b87805e1d2aa676cb3d1af335eaad9fce0c4c67fb04a607fead2bf1d8",
+              "size": 1624
+            },
+            "usr/share/man/man1/gh-gist-delete.1": {
+              "kind": "regular",
+              "sha256": "afc841fec22528f840fcd8b2a96a0ab2f18d53df03fddf8eab15bd1690fcbd97",
+              "size": 817
+            },
+            "usr/share/man/man1/gh-gist-edit.1": {
+              "kind": "regular",
+              "sha256": "07c1cbf1f34f82a87aa4dccf62527a5fa0a2b66779a5b4fb2c4bccf664267425",
+              "size": 1452
+            },
+            "usr/share/man/man1/gh-gist-list.1": {
+              "kind": "regular",
+              "sha256": "15a93bfb9ac7ee92e178115f1a441f7b1a5acaef8b6352d083bb7d1fd1795272",
+              "size": 1674
+            },
+            "usr/share/man/man1/gh-gist-rename.1": {
+              "kind": "regular",
+              "sha256": "80eb43d3ebf7540bc4324b9ef0dcb0fcdc225ac32b37a609455fde7525850028",
+              "size": 536
+            },
+            "usr/share/man/man1/gh-gist-view.1": {
+              "kind": "regular",
+              "sha256": "bea8561f44be8bb10bd934db93e6efdcd59479a7b960626951e86f772edc4f9f",
+              "size": 840
+            },
+            "usr/share/man/man1/gh-gist.1": {
+              "kind": "regular",
+              "sha256": "81446c61f674658dfefa79851c1929223455614d2f4ada4008ebc23afe9411b1",
+              "size": 794
+            },
+            "usr/share/man/man1/gh-gpg-key-add.1": {
+              "kind": "regular",
+              "sha256": "9608a638414ed623bbe966f8142ddf3c7e2f6ccdef9967af8ed7787801b9e919",
+              "size": 539
+            },
+            "usr/share/man/man1/gh-gpg-key-delete.1": {
+              "kind": "regular",
+              "sha256": "0e075497cb105cf27850514d67a4e4ccec9b38f985e72e6a3a8b73db7110d052",
+              "size": 539
+            },
+            "usr/share/man/man1/gh-gpg-key-list.1": {
+              "kind": "regular",
+              "sha256": "3488373f311f3268026e09c3f5b2a0bbf14bf5b9d16b67b98a8c233a869a8829",
+              "size": 479
+            },
+            "usr/share/man/man1/gh-gpg-key.1": {
+              "kind": "regular",
+              "sha256": "613f5bf5f1f54daadaf2c18db33d9697f262b30fd2647e9b26397e19e328492e",
+              "size": 719
+            },
+            "usr/share/man/man1/gh-issue-artifact-create.1": {
+              "kind": "regular",
+              "sha256": "76d39307fe57ad6410ac51b38df5680eee764a57b2f3d29e23c74de19497ec70",
+              "size": 2794
+            },
+            "usr/share/man/man1/gh-issue-artifact-delete.1": {
+              "kind": "regular",
+              "sha256": "bc6d23c620e10aa45025ce16b77a3cea7c3b3d3a33c3b51a7e77800aace763e9",
+              "size": 1283
+            },
+            "usr/share/man/man1/gh-issue-artifact-download.1": {
+              "kind": "regular",
+              "sha256": "bd85290be215f16bfac77b93e308eda68b35dec25a120d3038ebff2c1f672ece",
+              "size": 2349
+            },
+            "usr/share/man/man1/gh-issue-artifact-edit.1": {
+              "kind": "regular",
+              "sha256": "8d69f69da8acb96e398d919ee9b6da1dabcf1656d749fe98266a2f06b3a60b40",
+              "size": 2154
+            },
+            "usr/share/man/man1/gh-issue-artifact-list.1": {
+              "kind": "regular",
+              "sha256": "d5d62cce1222775695218069adb9f41da1aa733099278cfd9b29276538fa985a",
+              "size": 1714
+            },
+            "usr/share/man/man1/gh-issue-artifact-view.1": {
+              "kind": "regular",
+              "sha256": "a72ec90a6c8c971e4fcddcc4788fae7b9ba6ac13693d8dbe872677038bed3c2d",
+              "size": 2193
+            },
+            "usr/share/man/man1/gh-issue-artifact.1": {
+              "kind": "regular",
+              "sha256": "9b96cb2978da4ea9ec0d23bca03bc4e4719383783c6244b74a8002369634f9b2",
+              "size": 1376
+            },
+            "usr/share/man/man1/gh-issue-close.1": {
+              "kind": "regular",
+              "sha256": "854c5ae2cb4724d4bea5fce42c666f74e9cf7bff8fc18bf65f224251844f8f7a",
+              "size": 1182
+            },
+            "usr/share/man/man1/gh-issue-comment.1": {
+              "kind": "regular",
+              "sha256": "8214a660faee2bbee3dfaf197314a84a7e6b8ad86dcb833e9fa005134be6f4db",
+              "size": 2585
+            },
+            "usr/share/man/man1/gh-issue-create.1": {
+              "kind": "regular",
+              "sha256": "a8976d1a3a7a1bc8e5415919ce4ab1230d647d795a9eefa39a59b9f5a2214ba3",
+              "size": 4003
+            },
+            "usr/share/man/man1/gh-issue-delete.1": {
+              "kind": "regular",
+              "sha256": "77e033015abb35293b83367d64c7ea67a2ac75aab2162e07b516081b7f61b509",
+              "size": 667
+            },
+            "usr/share/man/man1/gh-issue-develop.1": {
+              "kind": "regular",
+              "sha256": "77d89f40629893d46ce831c6004f6cb3e17103777a73ae72f221abd5370bd4c3",
+              "size": 2060
+            },
+            "usr/share/man/man1/gh-issue-edit.1": {
+              "kind": "regular",
+              "sha256": "cdb85d4e87f2563a110d7e600085442dac9c3e3b8b938fa5505477ee8034ebb9",
+              "size": 4719
+            },
+            "usr/share/man/man1/gh-issue-list.1": {
+              "kind": "regular",
+              "sha256": "1de496e0b6ad08e7c5b55b6d311ab26aa1077b52763aa02e0d1df8f9e1f80606",
+              "size": 3104
+            },
+            "usr/share/man/man1/gh-issue-lock.1": {
+              "kind": "regular",
+              "sha256": "49e61cd8629b6a0a86908a79f58aeea331d5e6c7a0d92c0ff56434ab7e54ebe8",
+              "size": 747
+            },
+            "usr/share/man/man1/gh-issue-pin.1": {
+              "kind": "regular",
+              "sha256": "b7d05538d9b9d4a5e2f6131614ff8fdaf5a1c7eb7ff6e90df3aa36c28485bd9d",
+              "size": 932
+            },
+            "usr/share/man/man1/gh-issue-reopen.1": {
+              "kind": "regular",
+              "sha256": "ffdc7030be4a51b1e2cf59bc9b95d475753e53c9e8835eec00f1902134187c9f",
+              "size": 685
+            },
+            "usr/share/man/man1/gh-issue-status.1": {
+              "kind": "regular",
+              "sha256": "46bd3d8c49ccb446c5dfb9e77a38e9a5ea7b86af9c73c0f251682162233b4f85",
+              "size": 1355
+            },
+            "usr/share/man/man1/gh-issue-transfer.1": {
+              "kind": "regular",
+              "sha256": "e453b5d7c6b95302668ccb25eee6e52c46875402b9228f67fc09577c124e6ac7",
+              "size": 651
+            },
+            "usr/share/man/man1/gh-issue-unlock.1": {
+              "kind": "regular",
+              "sha256": "8977a96faa11150d06a8eb46621e504572fea4d5a75632624d16cad6b4318fee",
+              "size": 615
+            },
+            "usr/share/man/man1/gh-issue-unpin.1": {
+              "kind": "regular",
+              "sha256": "a9706b31bfd96b5e5fa74908e77a2d053190adb010c9955b65ca68d04bd6891a",
+              "size": 954
+            },
+            "usr/share/man/man1/gh-issue-view.1": {
+              "kind": "regular",
+              "sha256": "bd02b7b84189b843ffebb0c3675d4175a1a252d07272c60dc601b399f5e76b04",
+              "size": 1769
+            },
+            "usr/share/man/man1/gh-issue.1": {
+              "kind": "regular",
+              "sha256": "25e0d1a91e6aa1096cecf118d9a2ce8158986cb6ab1df0025827dad49f92f99b",
+              "size": 1547
+            },
+            "usr/share/man/man1/gh-label-clone.1": {
+              "kind": "regular",
+              "sha256": "11c5ddda207e31d3a3082224221bd79dbc163bfa2ee5b82bca4e63e62f05f466",
+              "size": 1528
+            },
+            "usr/share/man/man1/gh-label-create.1": {
+              "kind": "regular",
+              "sha256": "857c58c8fb4f4e2d76840f8001d04f34255116ec2a2f5f460600a6b7fa79f294",
+              "size": 1248
+            },
+            "usr/share/man/man1/gh-label-delete.1": {
+              "kind": "regular",
+              "sha256": "d4663e98caa66ae6fbb8b1823b09985b64d7d368cad4032d75fff5e251072c69",
+              "size": 675
+            },
+            "usr/share/man/man1/gh-label-edit.1": {
+              "kind": "regular",
+              "sha256": "b6a52d8eb5859ca93286d3499632eecf39a6c45620113466acdbde73a9c6881f",
+              "size": 1177
+            },
+            "usr/share/man/man1/gh-label-list.1": {
+              "kind": "regular",
+              "sha256": "fe496ee9139ba2a490b44c64e6405567f2f0b9e7092432347f8a73062ec1527e",
+              "size": 1816
+            },
+            "usr/share/man/man1/gh-label.1": {
+              "kind": "regular",
+              "sha256": "1f8f8c59c492bf1a62b391f272cbaccfd966f07ede3d2ab89768c42228e175d8",
+              "size": 886
+            },
+            "usr/share/man/man1/gh-licenses.1": {
+              "kind": "regular",
+              "sha256": "f2b477f5e749b38f8933034f7697671f620b5314b0a65ef78d67c0ba32def89b",
+              "size": 537
+            },
+            "usr/share/man/man1/gh-org-list.1": {
+              "kind": "regular",
+              "sha256": "e65a928a29b4d5e336083d95b80e02c33177cd0b49f7011b7ed2e46bfa3bb220",
+              "size": 699
+            },
+            "usr/share/man/man1/gh-org.1": {
+              "kind": "regular",
+              "sha256": "3925fafa7b73bcbad5120e276f55abca9147ae66661c6caef963462fee581b89",
+              "size": 591
+            },
+            "usr/share/man/man1/gh-pr-checkout.1": {
+              "kind": "regular",
+              "sha256": "9804651c6beca4d416d976d7c0d45f477135fce2fc8f6174dc2a020e3133bda5",
+              "size": 1390
+            },
+            "usr/share/man/man1/gh-pr-checks.1": {
+              "kind": "regular",
+              "sha256": "f44956272c955d72924dbbfb2c97593068f3636ead404e9aee02cb98c659c623",
+              "size": 1800
+            },
+            "usr/share/man/man1/gh-pr-close.1": {
+              "kind": "regular",
+              "sha256": "c3beefc1568bc8108b1725feeff619c863f26f6af58abb15c5506d58a4b991e3",
+              "size": 773
+            },
+            "usr/share/man/man1/gh-pr-comment.1": {
+              "kind": "regular",
+              "sha256": "e8beef56a949c5781fb3003b497a88ad34f62512d3019d9c836887487be9f1cf",
+              "size": 2594
+            },
+            "usr/share/man/man1/gh-pr-create.1": {
+              "kind": "regular",
+              "sha256": "08eefb1278cc03b61cba9e8645074325bf3799b3ae9b2d6187a722c0a13aae43",
+              "size": 5774
+            },
+            "usr/share/man/man1/gh-pr-diff.1": {
+              "kind": "regular",
+              "sha256": "b35d503e234fe51e7a443deffa442f71c88cdef346606f0caadb75295f539662",
+              "size": 2009
+            },
+            "usr/share/man/man1/gh-pr-edit.1": {
+              "kind": "regular",
+              "sha256": "6724a509da0fa96c8888c18e3dfccd11a46ba119b72502204010a960190e512a",
+              "size": 4777
+            },
+            "usr/share/man/man1/gh-pr-list.1": {
+              "kind": "regular",
+              "sha256": "f1d898439ab44e4cbb70134a10e489392de3aa097dd32b729c55d82f22b0039f",
+              "size": 3699
+            },
+            "usr/share/man/man1/gh-pr-lock.1": {
+              "kind": "regular",
+              "sha256": "56c3156357c4f185e78dca14c73f7e7e5ddd614c6f593aaa4f56157e5397dd7d",
+              "size": 742
+            },
+            "usr/share/man/man1/gh-pr-merge.1": {
+              "kind": "regular",
+              "sha256": "09af9f8ad811fefc57e88ee608a3cca3138414dc2d2371bca5b1472d9cda0517",
+              "size": 2095
+            },
+            "usr/share/man/man1/gh-pr-ready.1": {
+              "kind": "regular",
+              "sha256": "ac24fcc635edb081fde3a8369192248484269d39c244023141f0a2f3ab1095d0",
+              "size": 914
+            },
+            "usr/share/man/man1/gh-pr-reopen.1": {
+              "kind": "regular",
+              "sha256": "08ebde23c4bb70c8309c2a9b9e44914683092b381e2aa885ebc76514e1a11a59",
+              "size": 693
+            },
+            "usr/share/man/man1/gh-pr-revert.1": {
+              "kind": "regular",
+              "sha256": "22df61262730ec6e4cdf5c8aa0e42e95aa0bd2b27d28a0bb791bc21759af5721",
+              "size": 951
+            },
+            "usr/share/man/man1/gh-pr-review.1": {
+              "kind": "regular",
+              "sha256": "60874b6b6bdbfcad4fbc1b74c79dbcb716cbf4122a6b95235c6a3f53016b08b7",
+              "size": 2682
+            },
+            "usr/share/man/man1/gh-pr-status.1": {
+              "kind": "regular",
+              "sha256": "4d03be85e8f3d39975634a5b91ec1a11928c0ad8dfc63ca4c09663a5b3a08514",
+              "size": 2098
+            },
+            "usr/share/man/man1/gh-pr-unlock.1": {
+              "kind": "regular",
+              "sha256": "ecc392ba21e934c0366d5f96bb2374d2854de9823ef45866f04b8014f9d8016c",
+              "size": 610
+            },
+            "usr/share/man/man1/gh-pr-update-branch.1": {
+              "kind": "regular",
+              "sha256": "41e9dce9fb98ac746c71a8cc36bcb148f091b3b80f76a5204c98a2758aa486bc",
+              "size": 1257
+            },
+            "usr/share/man/man1/gh-pr-view.1": {
+              "kind": "regular",
+              "sha256": "290b7e15be073f339afa881580ec4b07b3c52056a9d26968f311de8bd0609c64",
+              "size": 2582
+            },
+            "usr/share/man/man1/gh-pr.1": {
+              "kind": "regular",
+              "sha256": "fe0d568d083282b1b53b1ed9b0360351f58a4e167e576aa0d725c3acf2ac2b82",
+              "size": 1956
+            },
+            "usr/share/man/man1/gh-preview-prompter.1": {
+              "kind": "regular",
+              "sha256": "6c35e2b3b9bec4803702184deb2aeade22ef1b0b8b13c0f5caa9e80d74de384a",
+              "size": 774
+            },
+            "usr/share/man/man1/gh-preview.1": {
+              "kind": "regular",
+              "sha256": "674fabf6081fe7af0dca6646d4961a35cebb8ed3e59e7805d07d47159e250a77",
+              "size": 699
+            },
+            "usr/share/man/man1/gh-project-close.1": {
+              "kind": "regular",
+              "sha256": "b55ba854f85b0584c540c1d2004a0aeb1fd9b3f2a74f1db83a1c47e84d15a64c",
+              "size": 1026
+            },
+            "usr/share/man/man1/gh-project-copy.1": {
+              "kind": "regular",
+              "sha256": "b25de284a93532780ce3bdd59f4aa742d143d40a4c276254977766b8788c535f",
+              "size": 1181
+            },
+            "usr/share/man/man1/gh-project-create.1": {
+              "kind": "regular",
+              "sha256": "65be1270aa20c1d164761a1449d68f047f7ebdd87c0f0d27ebd78ded4c45d7dc",
+              "size": 977
+            },
+            "usr/share/man/man1/gh-project-delete.1": {
+              "kind": "regular",
+              "sha256": "9a35d38aa34ce89a4c8d14637e69f73794650a0e33e481396e2d020d8363d266",
+              "size": 900
+            },
+            "usr/share/man/man1/gh-project-edit.1": {
+              "kind": "regular",
+              "sha256": "263fe5853a2ac1d0b5db07a38e211541fe57b3b636e32428027eb4e605d379bd",
+              "size": 1202
+            },
+            "usr/share/man/man1/gh-project-field-create.1": {
+              "kind": "regular",
+              "sha256": "01b36acb4436aa6b7500c4cce9093cd04ace31598188c88dec8f900f3db2917a",
+              "size": 1428
+            },
+            "usr/share/man/man1/gh-project-field-delete.1": {
+              "kind": "regular",
+              "sha256": "8d09d1a6294171d9a40d07d2eac662ec5cfecd6803caad6ee3b54ef0498ecc14",
+              "size": 790
+            },
+            "usr/share/man/man1/gh-project-field-list.1": {
+              "kind": "regular",
+              "sha256": "89837b7877759f7b228a3bece6d1ae418d510a9857d1e20bbef86211ac8a5824",
+              "size": 1024
+            },
+            "usr/share/man/man1/gh-project-item-add.1": {
+              "kind": "regular",
+              "sha256": "888ba2d643f3e44180e0615f533e1aa288f49c0b32a40cfd00db047608c29ef4",
+              "size": 1079
+            },
+            "usr/share/man/man1/gh-project-item-archive.1": {
+              "kind": "regular",
+              "sha256": "f74395d9dedf2980640c705c6c9fa89ccf73bff92384e68059da18c7d4f3d313",
+              "size": 1056
+            },
+            "usr/share/man/man1/gh-project-item-create.1": {
+              "kind": "regular",
+              "sha256": "14d411c846ef20b683159e38d2b99823c02bd48c2138fae1d8c4c219730ab5a3",
+              "size": 1119
+            },
+            "usr/share/man/man1/gh-project-item-delete.1": {
+              "kind": "regular",
+              "sha256": "d13a0f97a5f120a2230659e37e67729af473c2a37f97c202e3b0287d64bb51d3",
+              "size": 1021
+            },
+            "usr/share/man/man1/gh-project-item-edit.1": {
+              "kind": "regular",
+              "sha256": "79dd756870e73786a9f1127a68b9875dd4587e1ff9839703878c5b5333974457",
+              "size": 3199
+            },
+            "usr/share/man/man1/gh-project-item-list.1": {
+              "kind": "regular",
+              "sha256": "b92af5be2540845a73727d165398893196a143b39e62dcd8080fe12782c3ba3d",
+              "size": 2089
+            },
+            "usr/share/man/man1/gh-project-link.1": {
+              "kind": "regular",
+              "sha256": "ff3553c7f73feb5d1b56cb36cb84d79fdf01da0bed78c427d4a3f8c7ce5bcbb4",
+              "size": 1118
+            },
+            "usr/share/man/man1/gh-project-list.1": {
+              "kind": "regular",
+              "sha256": "1caeab483192a5d6ec18554f1f51e785095047193da849eeddc9424c4add2a1e",
+              "size": 1168
+            },
+            "usr/share/man/man1/gh-project-mark-template.1": {
+              "kind": "regular",
+              "sha256": "1d615beb6758fe336c304ac224bcb83ebfc40b46ab1aec7b5be4058433e106ec",
+              "size": 1083
+            },
+            "usr/share/man/man1/gh-project-unlink.1": {
+              "kind": "regular",
+              "sha256": "da74eebc4ef9d674853223be89484a403294d5eb3ec0c1d5e082ddbe5bd5b5e8",
+              "size": 1154
+            },
+            "usr/share/man/man1/gh-project-view.1": {
+              "kind": "regular",
+              "sha256": "6800d4355d106e0942213dc0cda8e5218bf7e3f1b8d1c8b7f9ec6785dc921512",
+              "size": 1025
+            },
+            "usr/share/man/man1/gh-project.1": {
+              "kind": "regular",
+              "sha256": "a6a95b3565c483976017d99e851faeeeb37e2737c5a331835aff00c728814e52",
+              "size": 2069
+            },
+            "usr/share/man/man1/gh-release-create.1": {
+              "kind": "regular",
+              "sha256": "e4b4f85f8092282c5eaad793d2c8ccb16857ce158656d438d498cf23f1982afa",
+              "size": 5379
+            },
+            "usr/share/man/man1/gh-release-delete-asset.1": {
+              "kind": "regular",
+              "sha256": "3618aa01ce1df08b44336c4570a8ab085b2bda03e2c1cf23a450bf69c8c4f6e4",
+              "size": 715
+            },
+            "usr/share/man/man1/gh-release-delete.1": {
+              "kind": "regular",
+              "sha256": "465e900b8db5df5e85ebccd1c53b7d6763362c47c7f3e000e032ed139abf1a40",
+              "size": 747
+            },
+            "usr/share/man/man1/gh-release-download.1": {
+              "kind": "regular",
+              "sha256": "191206d28a4d40890621bb850c1b3f6661ed51c00f8e427d6dfdc1a2b5d27932",
+              "size": 1915
+            },
+            "usr/share/man/man1/gh-release-edit.1": {
+              "kind": "regular",
+              "sha256": "edac4aeeed4ed6f4556be1c0adc9ee9e4bd8d82fa43aa475cede68594c68a52b",
+              "size": 1600
+            },
+            "usr/share/man/man1/gh-release-list.1": {
+              "kind": "regular",
+              "sha256": "a8931f1f3015e9bcaee89d07fc9969c15122b293cdfc5a9c83366714e3d489f3",
+              "size": 1355
+            },
+            "usr/share/man/man1/gh-release-upload.1": {
+              "kind": "regular",
+              "sha256": "37775e22254657cf3c85d101f54b413dce61e117647bff4b4cd24f4fc06898de",
+              "size": 1016
+            },
+            "usr/share/man/man1/gh-release-verify-asset.1": {
+              "kind": "regular",
+              "sha256": "87b3017ea6f32c8e4e52d80e03269ae3ec6f190d10b03f0b6475a63f7bd1e540",
+              "size": 1849
+            },
+            "usr/share/man/man1/gh-release-verify.1": {
+              "kind": "regular",
+              "sha256": "d48ff7214ec98e1adce17490a268ef5854dae7ea46a2d877ea0b5d13affae390",
+              "size": 1588
+            },
+            "usr/share/man/man1/gh-release-view.1": {
+              "kind": "regular",
+              "sha256": "0a72c6f1797d8b8c6f2dd3c8283a99e5b75c629cccf696a1d95a383c97eae036",
+              "size": 1404
+            },
+            "usr/share/man/man1/gh-release.1": {
+              "kind": "regular",
+              "sha256": "a6b3c6a28e85a6fb2003ede5619369565b8b74983fccc445a24e53d8d2ad73fa",
+              "size": 1204
+            },
+            "usr/share/man/man1/gh-repo-archive.1": {
+              "kind": "regular",
+              "sha256": "73cdf70f9e457e8e2f5b940a29db6ead7a4400bc5ed41b950d480d780bb12da0",
+              "size": 618
+            },
+            "usr/share/man/man1/gh-repo-autolink-create.1": {
+              "kind": "regular",
+              "sha256": "290ca49c7036fdfe8e35bf562910837d4629843ee12596b77a6226f8a3942389",
+              "size": 2038
+            },
+            "usr/share/man/man1/gh-repo-autolink-delete.1": {
+              "kind": "regular",
+              "sha256": "7e4128e6bbe23dc0d59b2c6a604d9234254c24d389b827e63fb199b39dfbdfc8",
+              "size": 766
+            },
+            "usr/share/man/man1/gh-repo-autolink-list.1": {
+              "kind": "regular",
+              "sha256": "4a25e54366bd5d28c67159fdf843e755d8465f2a47130d3a4c4c249a3d62a626",
+              "size": 1283
+            },
+            "usr/share/man/man1/gh-repo-autolink-view.1": {
+              "kind": "regular",
+              "sha256": "43fa2a0b2b51a59bae401d7f8f4bd242765ac0be90d8ae0f0beed00fa4efa346",
+              "size": 1058
+            },
+            "usr/share/man/man1/gh-repo-autolink.1": {
+              "kind": "regular",
+              "sha256": "7d0c471eb7b86bab5201b847d588a788448ae1bf852d5928215e9f9195d6d110",
+              "size": 1303
+            },
+            "usr/share/man/man1/gh-repo-clone.1": {
+              "kind": "regular",
+              "sha256": "3cb006ebc546375b481f10c4c07f5357e0e62a8e5b413a1f466901ee5654aa61",
+              "size": 2279
+            },
+            "usr/share/man/man1/gh-repo-create.1": {
+              "kind": "regular",
+              "sha256": "cba8449142ed8c84e8108f7418cc4b61448ff3879fa9941ddc5476ed4fdf17ce",
+              "size": 4194
+            },
+            "usr/share/man/man1/gh-repo-delete.1": {
+              "kind": "regular",
+              "sha256": "08236233aa97e578e410ac65b1859cb739b862c752c945448722ebde629a0f37",
+              "size": 1609
+            },
+            "usr/share/man/man1/gh-repo-deploy-key-add.1": {
+              "kind": "regular",
+              "sha256": "379b9cb7991c638aa5471b4254f298ed38107591dd7dc2909c984211bd6ca650",
+              "size": 1303
+            },
+            "usr/share/man/man1/gh-repo-deploy-key-delete.1": {
+              "kind": "regular",
+              "sha256": "cd878f38aa4730891e66f6c6a1c802faaf70a043ddac527eb6b40b8dcea36088",
+              "size": 664
+            },
+            "usr/share/man/man1/gh-repo-deploy-key-list.1": {
+              "kind": "regular",
+              "sha256": "8c0188d7d3bcace02a7eed9555709d1feeb7d20da0264b3b81c44f7db6abbd6c",
+              "size": 1046
+            },
+            "usr/share/man/man1/gh-repo-deploy-key.1": {
+              "kind": "regular",
+              "sha256": "fae7752acd7224d0d6ac3543500ca4bee60641eebf8385e891bab1dee0efa72b",
+              "size": 856
+            },
+            "usr/share/man/man1/gh-repo-edit.1": {
+              "kind": "regular",
+              "sha256": "fc734cbf24e9232f5ad65cb618bb9ec01dd5447a06cc5465a3b919ebafb19dd8",
+              "size": 3704
+            },
+            "usr/share/man/man1/gh-repo-fork.1": {
+              "kind": "regular",
+              "sha256": "c47059049eb247ac10c570d048d45b713117657965ed725760e3fe1028f734dc",
+              "size": 1642
+            },
+            "usr/share/man/man1/gh-repo-gitignore-list.1": {
+              "kind": "regular",
+              "sha256": "bc92deac7bac6763c9a3b085a217f370ebe075e48fb7c4566bd5876754326a77",
+              "size": 522
+            },
+            "usr/share/man/man1/gh-repo-gitignore-view.1": {
+              "kind": "regular",
+              "sha256": "7891b9652ee20162677d14b3be9b373d2e9755910be1293dd1b8ac5a04673673",
+              "size": 1080
+            },
+            "usr/share/man/man1/gh-repo-gitignore.1": {
+              "kind": "regular",
+              "sha256": "32500397b661b49a880b3a8601a482fbcafb632cfe9cbe4645f2fb77942da936",
+              "size": 673
+            },
+            "usr/share/man/man1/gh-repo-license-list.1": {
+              "kind": "regular",
+              "sha256": "22d0259baeecc427ae48e1c29a4266153e460696520b8e4e2eaba92fca3953cf",
+              "size": 631
+            },
+            "usr/share/man/man1/gh-repo-license-view.1": {
+              "kind": "regular",
+              "sha256": "84f08a196a15aa3545968196bf1ae138cae3da71c305c31c19f5284553b951a7",
+              "size": 1219
+            },
+            "usr/share/man/man1/gh-repo-license.1": {
+              "kind": "regular",
+              "sha256": "29f082f44e485ac0da9275738d2c2bba2431ee16d39800650e09f2b2cddb2e5e",
+              "size": 609
+            },
+            "usr/share/man/man1/gh-repo-list.1": {
+              "kind": "regular",
+              "sha256": "d0c5bc037b688314532d9c5b6fc63bdea41b96cd396be7f4f0921481ca630f66",
+              "size": 3070
+            },
+            "usr/share/man/man1/gh-repo-read-dir.1": {
+              "kind": "regular",
+              "sha256": "dd9354f9d0bff3fee7a740f067d209ae8408954e0db87a483e96003eb046fea5",
+              "size": 1808
+            },
+            "usr/share/man/man1/gh-repo-read-file.1": {
+              "kind": "regular",
+              "sha256": "08df966da7197801dfd5b1a149782343eb31ba2ad303501c3b3ce115ade801de",
+              "size": 2726
+            },
+            "usr/share/man/man1/gh-repo-rename.1": {
+              "kind": "regular",
+              "sha256": "bfebe065cf02bb3db977d252b26d1791ceaa911caaffb2d0abaae52c425b7488",
+              "size": 1368
+            },
+            "usr/share/man/man1/gh-repo-set-default.1": {
+              "kind": "regular",
+              "sha256": "a3bf950cb4d35914a23f644017d587544ecd5445d48b63c915a5599c647d40e7",
+              "size": 1510
+            },
+            "usr/share/man/man1/gh-repo-sync.1": {
+              "kind": "regular",
+              "sha256": "898b1a5d5fbe796f934248dbb9c61897da159dedb23694e564bb68cb2f33536c",
+              "size": 1626
+            },
+            "usr/share/man/man1/gh-repo-unarchive.1": {
+              "kind": "regular",
+              "sha256": "917ff86bfa3c931744518de3f7560a052422fba7b533e302f65a35a947162daf",
+              "size": 630
+            },
+            "usr/share/man/man1/gh-repo-view.1": {
+              "kind": "regular",
+              "sha256": "4a0c05641ea11e45ac8b84b6d46a4e5bfaaf65a408b347a58b41d3b869dd89ad",
+              "size": 2600
+            },
+            "usr/share/man/man1/gh-repo.1": {
+              "kind": "regular",
+              "sha256": "82473cae8a279dc9ed9358839ed2939e162393fb7acb868af10c94ce1941fec2",
+              "size": 1675
+            },
+            "usr/share/man/man1/gh-ruleset-check.1": {
+              "kind": "regular",
+              "sha256": "22c2578d02aeb3ada5b2d5879a760c9a5eff467b865b3166bf27c0e4a242c562",
+              "size": 1756
+            },
+            "usr/share/man/man1/gh-ruleset-list.1": {
+              "kind": "regular",
+              "sha256": "b513c8196da9e3c5e3fccbd803e3da68ba1d7e75837c8151b3b11b9ccaec1c5c",
+              "size": 2030
+            },
+            "usr/share/man/man1/gh-ruleset-view.1": {
+              "kind": "regular",
+              "sha256": "c7c75aa70de42ba45ff86c3175cd5f1ab09dc142df521506d8e00897f9f0c057",
+              "size": 1833
+            },
+            "usr/share/man/man1/gh-ruleset.1": {
+              "kind": "regular",
+              "sha256": "70cae5642f231f057404e21c12afccd85a2245a24cd71555cc8c8d56430c0f5a",
+              "size": 1091
+            },
+            "usr/share/man/man1/gh-run-cancel.1": {
+              "kind": "regular",
+              "sha256": "97ad79c98d66d8fda750a9977b9822b534eb3e2230e933207772c919dff7bf51",
+              "size": 655
+            },
+            "usr/share/man/man1/gh-run-delete.1": {
+              "kind": "regular",
+              "sha256": "6d4e913e3e99863ec5cd6179545ca7a75ac57c04c7dd157cebd9aec4254ca0e9",
+              "size": 720
+            },
+            "usr/share/man/man1/gh-run-download.1": {
+              "kind": "regular",
+              "sha256": "94d2d8c87240c5b3b9326cab3f2abc933d1ee1b4f7f85812832eecb1c089c581",
+              "size": 1801
+            },
+            "usr/share/man/man1/gh-run-list.1": {
+              "kind": "regular",
+              "sha256": "51345279fcebc67c80cde7141d83b1538ed52d58a89644bdea379de27c29241c",
+              "size": 2470
+            },
+            "usr/share/man/man1/gh-run-rerun.1": {
+              "kind": "regular",
+              "sha256": "ae017a845311f6c0a29a52d9d591d9823f796fa7fd333a0226ef4a01f0248949",
+              "size": 1514
+            },
+            "usr/share/man/man1/gh-run-view.1": {
+              "kind": "regular",
+              "sha256": "504c10b0da02b22cfab80ec120beac57549c5d6be3f9453c4d229e90c24ed12a",
+              "size": 3219
+            },
+            "usr/share/man/man1/gh-run-watch.1": {
+              "kind": "regular",
+              "sha256": "ce5496cc00f9b1faf657783f68b55b457ab39f140aae0d1b1b5f81bdd5498ff2",
+              "size": 1825
+            },
+            "usr/share/man/man1/gh-run.1": {
+              "kind": "regular",
+              "sha256": "a2eac8e65d7711018bacd07cd4ab6888d0b8b85560fc51d690bff1561e32fedc",
+              "size": 1062
+            },
+            "usr/share/man/man1/gh-search-code.1": {
+              "kind": "regular",
+              "sha256": "d0008ce635b767014d899aa595e63ddd817c538a89d7afd0870f5b9df973c0dc",
+              "size": 2685
+            },
+            "usr/share/man/man1/gh-search-commits.1": {
+              "kind": "regular",
+              "sha256": "c7bbc8ff02f73111d7a028de7563cb862a92b67e4f613836a0760cab79ba7dad",
+              "size": 3412
+            },
+            "usr/share/man/man1/gh-search-issues.1": {
+              "kind": "regular",
+              "sha256": "62ed15415e7d2fcdfa91646b5506397425b951d5e154b7774e67057d8e8e5bf9",
+              "size": 6018
+            },
+            "usr/share/man/man1/gh-search-prs.1": {
+              "kind": "regular",
+              "sha256": "aa34c2756fdb62c4bc44f65991ac3bed3eeb298ba247755c7c3dae00c76eb23f",
+              "size": 5955
+            },
+            "usr/share/man/man1/gh-search-repos.1": {
+              "kind": "regular",
+              "sha256": "9caa8e841206754447f7f6743ddc1c7357195462bdb713c73ffa4716ad284616",
+              "size": 4211
+            },
+            "usr/share/man/man1/gh-search.1": {
+              "kind": "regular",
+              "sha256": "d122bee29bbed3fc6e19a5a6c331e7b8334bedd092aa62411f2279300f135517",
+              "size": 2271
+            },
+            "usr/share/man/man1/gh-secret-delete.1": {
+              "kind": "regular",
+              "sha256": "04df2f2f4598c5bd56b4980bed3eff746bd299d5c79162fa8891924a9735e9e3",
+              "size": 1411
+            },
+            "usr/share/man/man1/gh-secret-list.1": {
+              "kind": "regular",
+              "sha256": "266ad93b6c0455a5d2f74ccce58e2ca00afb23f57e3bd0504b01c0c1caf9389f",
+              "size": 1752
+            },
+            "usr/share/man/man1/gh-secret-set.1": {
+              "kind": "regular",
+              "sha256": "4a8d46cd378e2d90d858d7cdb74fb9bfbfa5d7c2fbe3069d2da156db89e1a79e",
+              "size": 3403
+            },
+            "usr/share/man/man1/gh-secret.1": {
+              "kind": "regular",
+              "sha256": "919695fa6710f4b931e24637e7b9d1bfe270db9b4c150ffbe200122a4187e59e",
+              "size": 1040
+            },
+            "usr/share/man/man1/gh-skill-install.1": {
+              "kind": "regular",
+              "sha256": "0b6ae9d0e94d8b2a40a5e6a9ecc287fc6b7fe3a99e677cf21b837726ec436c43",
+              "size": 7410
+            },
+            "usr/share/man/man1/gh-skill-list.1": {
+              "kind": "regular",
+              "sha256": "66c010c272f250f44bd85aaacfe12a6b86c95076472a04b7c822adaf0d1b9ad8",
+              "size": 2245
+            },
+            "usr/share/man/man1/gh-skill-preview.1": {
+              "kind": "regular",
+              "sha256": "49271f5b221496050e9136ab6ca7c5453d67c42946e9667fd00066efeeb43017",
+              "size": 2264
+            },
+            "usr/share/man/man1/gh-skill-publish.1": {
+              "kind": "regular",
+              "sha256": "177a59afd8d387c9ac5123c36ef506e6e1a1da8c2453c39fe23addf6e731737c",
+              "size": 2275
+            },
+            "usr/share/man/man1/gh-skill-search.1": {
+              "kind": "regular",
+              "sha256": "f905ff1f084cddf0c6bd420e1e8f9ae4027933bb6bcd66cf3d7d3d481ba3186f",
+              "size": 1890
+            },
+            "usr/share/man/man1/gh-skill-update.1": {
+              "kind": "regular",
+              "sha256": "bdd3c375702ea0a6a0a8d530ef08028b4a2eab4e5480356802c025683042532f",
+              "size": 3029
+            },
+            "usr/share/man/man1/gh-skill.1": {
+              "kind": "regular",
+              "sha256": "a4c19bdb8b8032db5e93e2c21f888ea610faed86785e7b63acea9a06ca679346",
+              "size": 1555
+            },
+            "usr/share/man/man1/gh-ssh-key-add.1": {
+              "kind": "regular",
+              "sha256": "050aaf528cc01864e0e8173d0a0e6abb55cf78678c3691a2be102263d664c8b5",
+              "size": 646
+            },
+            "usr/share/man/man1/gh-ssh-key-delete.1": {
+              "kind": "regular",
+              "sha256": "4079c271bbf9431a69f613ca21ed06ac000b716c447481f514803169444b8849",
+              "size": 536
+            },
+            "usr/share/man/man1/gh-ssh-key-list.1": {
+              "kind": "regular",
+              "sha256": "bc25e749ff01341b6ae5e0b5fb35f95d22913837dcc191edbe5ede10e63e0b92",
+              "size": 479
+            },
+            "usr/share/man/man1/gh-ssh-key.1": {
+              "kind": "regular",
+              "sha256": "f321fd54b255636d6be4aedaf13d635967c67dc81786c4afe916d540fd87231f",
+              "size": 721
+            },
+            "usr/share/man/man1/gh-status.1": {
+              "kind": "regular",
+              "sha256": "6f786ba031f1e56646f2b22c3e07a2b78fdb118fae7982559483136f5af82b0f",
+              "size": 1152
+            },
+            "usr/share/man/man1/gh-variable-delete.1": {
+              "kind": "regular",
+              "sha256": "a89ad74fa94bf333989bff76fdbdaf4357f7944c5c77e6c8ebc48d02f8e0d795",
+              "size": 1154
+            },
+            "usr/share/man/man1/gh-variable-get.1": {
+              "kind": "regular",
+              "sha256": "a6c5c064f3945c0ded276e34d6f5956d14a7fe6a14b35492af3a66f6639d22f6",
+              "size": 1511
+            },
+            "usr/share/man/man1/gh-variable-list.1": {
+              "kind": "regular",
+              "sha256": "5f6c9f7f278fe2c8560a37f8c4f261407628cd4594c02028d761704d59d786a5",
+              "size": 1528
+            },
+            "usr/share/man/man1/gh-variable-set.1": {
+              "kind": "regular",
+              "sha256": "1e07993726cf31878a9c5320d53687579f72230f75c7cef3811b9c08adf53e2f",
+              "size": 2482
+            },
+            "usr/share/man/man1/gh-variable.1": {
+              "kind": "regular",
+              "sha256": "64739e7017a943b93571002fa9b9d1c41e401617b54b68c8c3eabee1cef56e40",
+              "size": 977
+            },
+            "usr/share/man/man1/gh-workflow-disable.1": {
+              "kind": "regular",
+              "sha256": "9030d2334e8447d75d8c9eb612899e29c347d9ccc6a25d281eff30367a40a94d",
+              "size": 741
+            },
+            "usr/share/man/man1/gh-workflow-enable.1": {
+              "kind": "regular",
+              "sha256": "4da7cd200a76a7ba7f11aaf309f002284c6487a1a3eae54b4a83a5a726281c86",
+              "size": 729
+            },
+            "usr/share/man/man1/gh-workflow-list.1": {
+              "kind": "regular",
+              "sha256": "3763201e00b1e5748e88f58ca0cd2bb8b5ce06b21db68517c7bbd46b77e33efa",
+              "size": 1188
+            },
+            "usr/share/man/man1/gh-workflow-run.1": {
+              "kind": "regular",
+              "sha256": "a1a13427b7aaf0204ea56386849acb3a0bc4c8ae7f9b2a061c70cd01ddb6fd68",
+              "size": 2222
+            },
+            "usr/share/man/man1/gh-workflow-view.1": {
+              "kind": "regular",
+              "sha256": "f2d9b497497ff77577f84f73ff1834cbde4ff3041286cc05535440eb92d54d90",
+              "size": 1047
+            },
+            "usr/share/man/man1/gh-workflow.1": {
+              "kind": "regular",
+              "sha256": "90b312030f2b85c38d0e378e2916f334bc3017bb260dfeb3d4c6314544537559",
+              "size": 961
+            },
+            "usr/share/man/man1/gh.1": {
+              "kind": "regular",
+              "sha256": "dbbc887e56e474b1051bd3ab9ff985e35cc29938de96e271ca53ce7ec5329854",
+              "size": 2561
+            },
+            "usr/share/zsh/site-functions/_gh": {
+              "kind": "regular",
+              "sha256": "c1b37eedd5c365ac38070fb7eda79003e229bc16616f78a0ce94d774941deef1",
+              "size": 7604
+            },
+            "usr/share/zsh/vendor-completions/_gh": {
+              "kind": "regular",
+              "sha256": "c1b37eedd5c365ac38070fb7eda79003e229bc16616f78a0ce94d774941deef1",
+              "size": 7604
+            }
+          },
+          "trust": "CHECKSUM_MATCH_ONLY; signed metadata verification external prerequisite"
+        },
+        "status": "INDEX_AND_ARCHIVE_SHA256_MATCH",
+        "version": "2.108.0"
+      }
+    ]
+  }
+}
